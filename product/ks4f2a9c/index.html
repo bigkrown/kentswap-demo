@@ -1,0 +1,3126 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en"><head>
+<style class="kint-rich-style">.kint-rich{--spacing: 4px;--nav-size: 15px;--backdrop-color: rgba(255, 255, 255, 0.9);--main-background: #e0eaef;--secondary-background: #c1d4df;--text-color: #1d1e1e;--variable-name-color: #1d1e1e;--variable-type-color: #0092db;--variable-type-color-hover: #5cb730;--border-color: #b6cedb;--border-color-hover: #0092db;--border: 1px solid var(--border-color);--foldout-max-size: calc(100vh - 100px);--foldout-zindex: 999999;--caret-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 150'><g stroke-width='2' fill='%23FFF'><path d='M1 1h28v28H1zm5 14h18m-9 9V6M1 61h28v28H1zm5 14h18' stroke='%23379'/><path d='M1 31h28v28H1zm5 14h18m-9 9V36M1 91h28v28H1zm5 14h18' stroke='%235A3'/><path d='M1 121h28v28H1zm5 5l18 18m-18 0l18-18' stroke='%23CCC'/></g></svg>");--ap-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><g stroke='%23000' fill='transparent'><path d='M2 8h3m3 3v3M8 2v3m3 3h3M3 8' stroke-width='2' stroke-linecap='round'/><circle stroke-width='1.5' r='4.5' cx='8' cy='8'/></g></svg>");--folder-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M2 2h4l2 2h6v9H2V2h2' stroke-width='2' stroke='%23000' fill='transparent' stroke-linejoin='round'/></svg>");--search-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><g stroke='%23000' fill='transparent'><path d='M2 14l3-3' stroke-linecap='round' stroke-width='3'/><circle stroke-width='2' r='5' cx='9' cy='7'/></g></svg>");font-size:13px;overflow-x:auto;white-space:nowrap;background:var(--backdrop-color);direction:ltr;contain:content}.kint-rich.kint-folder{position:fixed;bottom:0;left:0;right:0;z-index:var(--foldout-zindex);width:100%;margin:0;display:block}.kint-rich.kint-folder dd.kint-foldout{max-height:var(--foldout-max-size);padding-right:calc(var(--spacing)*2);overflow-y:scroll;display:none}.kint-rich.kint-folder dd.kint-foldout.kint-show{display:block}.kint-rich::selection{background:var(--border-color-hover);color:var(--text-color)}.kint-rich .kint-focused{box-shadow:0 0 3px 3px var(--variable-type-color-hover)}.kint-rich .kint-focused.kint-weak-focus{box-shadow:0 0 3px 1px color-mix(in srgb, var(--variable-type-color-hover) 50%, transparent)}.kint-rich,.kint-rich::before,.kint-rich::after,.kint-rich *,.kint-rich *::before,.kint-rich *::after{box-sizing:border-box;border-radius:0;color:var(--text-color);float:none !important;font-family:Consolas,Menlo,Monaco,Lucida Console,Liberation Mono,DejaVu Sans Mono,Bitstream Vera Sans Mono,Courier New,monospace,serif;line-height:15px;margin:0;padding:0;text-align:left}.kint-rich{margin:calc(var(--spacing)*2) 0}.kint-rich dt,.kint-rich dl{width:auto}.kint-rich dt,.kint-rich div.access-path{background:var(--main-background);border:var(--border);color:var(--text-color);display:block;font-weight:bold;list-style:none outside none;overflow:auto;padding:var(--spacing)}.kint-rich dt:hover,.kint-rich div.access-path:hover{border-color:var(--border-color-hover)}.kint-rich>dl dl{padding:0 0 0 calc(var(--spacing)*3)}.kint-rich dt.kint-parent>nav,.kint-rich>footer>nav{background:var(--caret-image) no-repeat scroll 0 0/var(--nav-size) 75px rgba(0,0,0,0);cursor:pointer;display:inline-block;height:var(--nav-size);width:var(--nav-size);margin-right:3px;vertical-align:middle}.kint-rich dt.kint-parent:hover>nav,.kint-rich>footer>nav:hover{background-position:0 25%}.kint-rich dt.kint-parent.kint-show>nav,.kint-rich>footer.kint-show>nav{background-position:0 50%}.kint-rich dt.kint-parent.kint-show:hover>nav,.kint-rich>footer.kint-show>nav:hover{background-position:0 75%}.kint-rich dt.kint-parent.kint-locked>nav{background-position:0 100%}.kint-rich dt.kint-parent+dd{display:none;border-left:1px dashed var(--border-color);contain:strict}.kint-rich dt.kint-parent.kint-show+dd{display:block;contain:content}.kint-rich var,.kint-rich var a{color:var(--variable-type-color);font-style:normal}.kint-rich dt:hover var,.kint-rich dt:hover var a{color:var(--variable-type-color-hover)}.kint-rich dfn{font-style:normal;font-family:monospace;color:var(--variable-name-color)}.kint-rich pre{color:var(--text-color);margin:0 0 0 calc(var(--spacing)*3);padding:5px;overflow-y:hidden;border-top:0;border:var(--border);background:var(--main-background);display:block;word-break:normal}.kint-rich .kint-access-path-trigger,.kint-rich .kint-folder-trigger,.kint-rich .kint-search-trigger{background:color-mix(in srgb, var(--text-color) 80%, transparent);border-radius:3px;padding:2px;height:var(--nav-size);width:var(--nav-size);font-size:var(--nav-size);margin-left:5px;font-weight:bold;text-align:center;line-height:1;float:right !important;cursor:pointer;position:relative;overflow:hidden}.kint-rich .kint-access-path-trigger::before,.kint-rich .kint-folder-trigger::before,.kint-rich .kint-search-trigger::before{display:block;content:"";width:100%;height:100%;background:var(--main-background);mask:center/contain no-repeat alpha}.kint-rich .kint-access-path-trigger:hover,.kint-rich .kint-folder-trigger:hover,.kint-rich .kint-search-trigger:hover{background:var(--main-background)}.kint-rich .kint-access-path-trigger:hover::before,.kint-rich .kint-folder-trigger:hover::before,.kint-rich .kint-search-trigger:hover::before{background:var(--text-color)}.kint-rich .kint-access-path-trigger::before{mask-image:var(--ap-image)}.kint-rich .kint-folder-trigger::before{mask-image:var(--folder-image)}.kint-rich .kint-search-trigger::before{mask-image:var(--search-image)}.kint-rich input.kint-search{display:none;border:var(--border);border-top-width:0;border-bottom-width:0;padding:var(--spacing);float:right !important;margin:calc(var(--spacing)*-1) 0;color:var(--variable-name-color);background:var(--secondary-background);height:calc(var(--nav-size) + var(--spacing)*2);width:calc(var(--nav-size)*10);position:relative;z-index:100}.kint-rich input.kint-search.kint-show{display:block}.kint-rich .kint-search-root ul.kint-tabs>li:not(.kint-search-match){background:var(--secondary-background);filter:saturate(0);opacity:.5}.kint-rich .kint-search-root dl:not(.kint-search-match){opacity:.5}.kint-rich .kint-search-root dl:not(.kint-search-match)>dt{background:var(--main-background);filter:saturate(0)}.kint-rich .kint-search-root dl:not(.kint-search-match) dl,.kint-rich .kint-search-root dl:not(.kint-search-match) ul.kint-tabs>li:not(.kint-search-match){opacity:1}.kint-rich div.access-path{background:var(--secondary-background);display:none;margin-top:5px;padding:4px;white-space:pre}.kint-rich div.access-path.kint-show{display:block}.kint-rich footer{padding:0 3px 3px;font-size:9px;background:rgba(0,0,0,0)}.kint-rich footer>.kint-folder-trigger{background:rgba(0,0,0,0)}.kint-rich footer>.kint-folder-trigger::before{background:var(--text-color)}.kint-rich footer nav{height:10px;width:10px;background-size:10px 50px}.kint-rich footer>ol{display:none;margin-left:32px}.kint-rich footer.kint-show>ol{display:block}.kint-rich a{color:var(--text-color);text-shadow:none;text-decoration:underline}.kint-rich a:hover{color:var(--variable-name-color);border-bottom:1px dotted var(--variable-name-color)}.kint-rich ul{list-style:none;padding-left:calc(var(--spacing)*3)}.kint-rich ul:not(.kint-tabs) li{border-left:1px dashed var(--border-color)}.kint-rich ul:not(.kint-tabs) li>dl{border-left:none}.kint-rich ul.kint-tabs{margin:0 0 0 calc(var(--spacing)*3);padding-left:0;background:var(--main-background);border:var(--border);border-top:0}.kint-rich ul.kint-tabs>li{background:var(--secondary-background);border:var(--border);cursor:pointer;display:inline-block;height:calc(var(--spacing)*6);margin:calc(var(--spacing)/2);padding:0 calc(2px + var(--spacing)*2.5);vertical-align:top}.kint-rich ul.kint-tabs>li:hover,.kint-rich ul.kint-tabs>li.kint-active-tab:hover{border-color:var(--border-color-hover);color:var(--variable-type-color-hover)}.kint-rich ul.kint-tabs>li.kint-active-tab{background:var(--main-background);border-top:0;margin-top:-1px;height:27px;line-height:24px}.kint-rich ul.kint-tabs>li:not(.kint-active-tab){line-height:calc(var(--spacing)*5)}.kint-rich ul.kint-tabs li+li{margin-left:0}.kint-rich ul.kint-tab-contents>li{display:none;contain:strict}.kint-rich ul.kint-tab-contents>li.kint-show{display:block;contain:content}.kint-rich dt:hover+dd>ul>li.kint-active-tab{border-color:var(--border-color-hover);color:var(--variable-type-color-hover)}.kint-rich dt>.kint-color-preview{width:var(--nav-size);height:var(--nav-size);display:inline-block;vertical-align:middle;margin-left:10px;border:var(--border);background-color:#ccc;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2 2"><path fill="%23FFF" d="M0 0h1v2h1V1H0z"/></svg>');background-size:min(20px,100%)}.kint-rich dt>.kint-color-preview:hover{border-color:var(--border-color-hover)}.kint-rich dt>.kint-color-preview>div{width:100%;height:100%}.kint-rich table{border-collapse:collapse;empty-cells:show;border-spacing:0}.kint-rich table *{font-size:12px}.kint-rich table dt{background:none;padding:calc(var(--spacing)/2)}.kint-rich table dt .kint-parent{min-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kint-rich table td,.kint-rich table th{border:var(--border);padding:calc(var(--spacing)/2);vertical-align:center}.kint-rich table th{cursor:alias}.kint-rich table td:first-child,.kint-rich table th{font-weight:bold;background:var(--secondary-background);color:var(--variable-name-color)}.kint-rich table td{background:var(--main-background);white-space:pre}.kint-rich table td>dl{padding:0}.kint-rich table pre{border-top:0;border-right:0}.kint-rich table thead th:first-child{background:none;border:0}.kint-rich table tr:hover>td{box-shadow:0 0 1px 0 var(--border-color-hover) inset}.kint-rich table tr:hover var{color:var(--variable-type-color-hover)}.kint-rich table ul.kint-tabs li.kint-active-tab{height:20px;line-height:17px}.kint-rich pre.kint-source{margin-left:-1px}.kint-rich pre.kint-source[data-kint-filename]:before{display:block;content:attr(data-kint-filename);margin-bottom:var(--spacing);padding-bottom:var(--spacing);border-bottom:1px solid var(--secondary-background)}.kint-rich pre.kint-source>div:before{display:inline-block;content:counter(kint-l);counter-increment:kint-l;border-right:1px solid var(--border-color-hover);padding-right:calc(var(--spacing)*2);margin-right:calc(var(--spacing)*2)}.kint-rich pre.kint-source>div.kint-highlight{background:var(--secondary-background)}.kint-rich .kint-microtime-js .kint-microtime-lap{text-shadow:-1px 0 var(--border-color-hover),0 1px var(--border-color-hover),1px 0 var(--border-color-hover),0 -1px var(--border-color-hover);color:var(--main-background);font-weight:bold}.kint-rich{--main-background: #f8f8f8;--secondary-background: #f8f8f8;--variable-type-color: #06f;--variable-type-color-hover: #f00;--border-color: #d7d7d7;--border-color-hover: #aaa;--alternative-background: #fff;--highlight-color: #cfc;--caret-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 150'><path d='M6 7h18l-9 15zm0 30h18l-9 15zm0 45h18l-9-15zm0 30h18l-9-15zm0 12l18 18m-18 0l18-18' fill='%23555'/><path d='M6 126l18 18m-18 0l18-18' stroke-width='2' stroke='%23555'/></svg>")}.kint-rich .kint-focused{box-shadow:0 0 3px 2px var(--variable-type-color-hover)}.kint-rich dt{font-weight:normal}.kint-rich dt.kint-parent{margin-top:4px}.kint-rich dl dl{margin-top:4px;padding-left:25px;border-left:none}.kint-rich>dl>dt{background:var(--secondary-background)}.kint-rich ul{margin:0;padding-left:0}.kint-rich ul:not(.kint-tabs)>li{border-left:0}.kint-rich ul.kint-tabs{background:var(--secondary-background);border:var(--border);border-width:0 1px 1px 1px;padding:4px 0 0 12px;margin-left:-1px;margin-top:-1px}.kint-rich ul.kint-tabs li,.kint-rich ul.kint-tabs li+li{margin:0 0 0 4px}.kint-rich ul.kint-tabs li{border-bottom-width:0;height:calc(var(--spacing)*6 + 1px)}.kint-rich ul.kint-tabs li:first-child{margin-left:0}.kint-rich ul.kint-tabs li.kint-active-tab{border-top:var(--border);background:var(--alternative-background);font-weight:bold;padding-top:0;border-bottom:1px solid var(--alternative-background) !important;margin-bottom:-1px}.kint-rich ul.kint-tabs li.kint-active-tab:hover{border-bottom:1px solid var(--alternative-background)}.kint-rich ul>li>pre{border:var(--border)}.kint-rich dt:hover+dd>ul{border-color:var(--border-color-hover)}.kint-rich pre{background:var(--alternative-background);margin-top:4px;margin-left:25px}.kint-rich .kint-source{margin-left:-1px}.kint-rich .kint-source .kint-highlight{background:var(--highlight-color)}.kint-rich .kint-parent.kint-show>.kint-search{border-bottom-width:1px}.kint-rich table td{background:var(--alternative-background)}.kint-rich table td>dl{padding:0;margin:0}.kint-rich table td>dl>dt.kint-parent{margin:0}.kint-rich table td:first-child,.kint-rich table td,.kint-rich table th{padding:2px 4px}.kint-rich table dd,.kint-rich table dt{background:var(--alternative-background)}.kint-rich table tr:hover>td{box-shadow:none;background:var(--highlight-color)}
+</style>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Detail - KentSwap</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <!-- Optionally, Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Add this to your <head> section -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+  <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js" crossorigin="anonymous"></script>
+
+  <!-- Common JS -->
+  <script src="/kentswap-demo/js/common.js"></script>
+
+
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.5/css/jquery.dataTables.min.css">
+  <script src="https://cdn.datatables.net/1.13.5/js/jquery.dataTables.min.js"></script>
+  
+
+
+  <!-- font -->
+  <link rel="stylesheet" href="/kentswap-demo/css/fonts/fonts.css">
+  <!-- Icons -->
+  <link rel="stylesheet" href="/kentswap-demo/css/fonts/font-icons.css">
+
+
+  <link rel="stylesheet" href="/kentswap-demo/css/common.css">
+
+
+  <link rel="shortcut icon" href="/kentswap-demo/images/favicon.png" type="image/png">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/kentswap-demo/images/favicon.png">
+ <link rel="icon" type="image/png" sizes="16x16" href="/kentswap-demo/images/favicon.png">
+  
+
+
+
+  <noscript>
+    <p class="noscript-warning">JavaScript is disabled in your browser. This site requires JavaScript to be enabled.</p>
+  </noscript>
+<!-- DEBUG-VIEW ENDED 1 APPPATH\Views\frontend\partials\header.php -->
+<link href="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox/dist/jquery.fancybox.min.css" rel="stylesheet">
+
+<style>
+    nav {
+        background: #FDF0AB !important;
+    }
+
+    .secondary-nav .nav-link.active {
+        color: #B09600 !important;
+    }
+
+    .secondary-nav .nav-link:hover {
+        color: #B09600 !important;
+    }
+
+    .help {
+        background-color: #B09600 !important;
+        color: #FFF !important;
+        border-radius: 30px !important;
+        padding: 0.5rem 1rem;
+        font-weight: 500;
+    }
+
+    footer,
+    .hero-section {
+        background: #FFF9E5 !important;
+    }
+
+    .related-products {
+        background-color: #FFF;
+        padding: 50px 0;
+    }
+
+    .related-products .product-card {
+        text-align: center;
+        padding: 20px;
+        background: none !important;
+    }
+
+    .related-products .product-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .related-products .product-card img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+
+    .related-products .product-name {
+        font-size: 16px;
+        color: #9F9F9F;
+        margin-bottom: 10px;
+    }
+
+    .related-products .product-name a {
+        color: #333;
+        font-weight: normal;
+    }
+
+    .related-products .product-price {
+        font-size: 16px;
+        color: #333;
+        font-weight: bold;
+    }
+
+    .view-more-btn {
+        font-size: 16px;
+        color: #000;
+        text-decoration: underline;
+        font-weight: bold;
+    }
+
+    .view-more-btn:hover {
+        color: #6E4D9B;
+    }
+
+
+    /* Additional Detail Section Styling */
+    .additional-detail {
+        background-color: #FFF;
+        padding: 50px 0;
+    }
+
+    .additional-detail h1 {
+        color: #9F9F9F;
+        font-weight: bold;
+        padding-bottom: 30px;
+    }
+
+    .nav-tabs {}
+
+    .nav-tabs .nav-link {
+        color: #9F9F9F;
+        font-weight: bold;
+        font-size: 18px;
+        text-decoration: none;
+    }
+
+    .nav-tabs .nav-link.active {
+        color: #FFF;
+        font-weight: bold;
+    }
+
+    .tab-content {
+        padding: 30px;
+    }
+
+    .description-text {
+        font-size: 16px;
+        color: #9F9F9F;
+        line-height: 1.6;
+    }
+
+    .review {
+        padding: 10px;
+        border-radius: 5px;
+        margin-bottom: 15px;
+    }
+
+    .review p {
+        margin-bottom: 5px;
+    }
+
+    /* Image Styling */
+    .additional-detail .img-fluid {
+        border-radius: 10px;
+    }
+
+
+
+    section.product-detail-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 40px 0;
+        background-color: #FFF;
+    }
+
+    .product-image-container {
+        /* width: 60%; */
+        padding: 20px;
+    }
+
+    .product-image-container img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .gallery-thumbnails {
+        display: flex;
+        justify-content: space-between;
+        padding-top: 10px;
+    }
+
+    .gallery-thumbnails img {
+        width: 18%;
+        cursor: pointer;
+        border-radius: 5px;
+        border: 2px solid transparent;
+    }
+
+    .gallery-thumbnails img:hover {
+        border-color: #9B47E6;
+    }
+
+    .product-info-container {
+        width: 35%;
+        padding: 20px;
+    }
+
+
+    .product-card {
+
+        border-radius: 5px;
+        padding: 15px;
+        text-align: center;
+        background-color: #fff;
+    }
+
+    .product-card img {
+        max-height: 150px;
+        object-fit: contain;
+    }
+
+    .product-name {
+        font-size: 1rem;
+        font-weight: bold;
+        color: #333;
+        font-weight: normal !important;
+    }
+
+    .product-price {
+        font-size: 1.2rem;
+        color: #9F9F9F;
+    }
+
+
+    .product-description {
+        margin-top: 20px;
+        color: #9F9F9F;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .size-selection,
+    .color-selection {
+        margin-top: 20px;
+    }
+
+    .size-selection select,
+    .color-selection select {
+        padding: 10px;
+        margin-right: 15px;
+        border-radius: 5px;
+        border: 1px solid #9B47E6;
+    }
+
+    /* .add-to-cart-btn {
+       margin-top: 0px;
+        background-color: #fff;
+        color: #000;
+     padding: 12px 30px; 
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        border: 1px solid #000; 
+    }
+
+    .add-to-cart-btn:hover {
+        background-color: #6E4D9B;
+    } */
+
+    .add-to-cart-btn {
+        margin-top: 0px;
+        /* background-color: #0064D2; */
+        color: #fff;
+        padding: 12px 30px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        /* border: 1px solid #0064D2; */
+    }
+
+    .social-share {
+        margin-top: 20px;
+    }
+
+    .social-share a {
+        margin-right: 15px;
+        color: #000;
+        font-size: 20px;
+    }
+
+
+    .product-detail-container {
+        display: flex;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .gallery-thumbnails-container {
+        max-width: 100px;
+        text-align: center;
+        max-height: 100px;
+        border: 1px solid #ccc;
+    }
+
+    .thumbnail-img {
+        width: 100%;
+        height: 100px;
+        object-fit: cover;
+        cursor: pointer;
+        border: 2px solid transparent;
+        border-radius: 5px;
+        transition: border-color 0.3s ease;
+        padding: 5px;
+    }
+
+    .thumbnail-img:hover,
+    .thumbnail-img.active {
+        border-color: #007bff;
+        /* Highlight border */
+    }
+
+    .product-image-container {
+        flex-grow: 1;
+        text-align: center;
+
+    }
+
+    .product-image-container img {
+        /* max-width: 100%; */
+        border-radius: 8px;
+        background-color: #FFF9E5;
+    }
+
+
+    .main-image {
+        width: 100%;
+        height: 400px;
+        /* Set a fixed height */
+        overflow: hidden;
+        /* Ensure no overflow when images are loaded */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #FFF9E5;
+        /* Optional background color */
+    }
+
+    .social-share {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .social-share a {
+        text-decoration: none;
+        font-size: 20px;
+        color: #333;
+        transition: color 0.3s;
+    }
+
+    .social-share a:hover {
+        color: #007bff;
+    }
+
+    .wishlist {
+        cursor: pointer;
+        font-size: 20px;
+        color: #333;
+        transition: color 0.3s;
+    }
+
+    .wishlist.active {
+        color: red;
+    }
+
+    .rating-stars {
+        color: orange;
+    }
+
+    .quantity-input {
+        width: 50px;
+        text-align: center;
+    }
+
+    .profile-images img {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+    }
+
+    .thumbnail img {
+        margin: 5px;
+        height: 100px;
+        object-fit: cover;
+        cursor: pointer;
+        border: 2px solid transparent;
+        border-radius: 5px;
+        transition: border-color 0.3s ease;
+        padding: 5px;
+    }
+
+    .thumbnail img:hover {
+        border-color: #FFF9E5 !important;
+    }
+
+    .badge-md {
+        font-size: 12px;
+        /* Adjust as needed */
+        padding: 0.5em 0.75em;
+        color: #000;
+        background-color: #FDF0AB !important;
+        font-weight: normal !important;
+    }
+
+    .carousel-item img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        /* forces 1:1 aspect ratio */
+        object-fit: cover;
+        object-position: center;
+    }
+
+
+    /* Alert messages */
+    .alert {
+        padding: 1rem;
+        margin-bottom: 1rem;
+        border-radius: 5px;
+    }
+
+    .alert-success {
+        background-color: #d4edda;
+        color: #155724;
+        border: 1px solid #c3e6cb;
+    }
+
+    .alert-error {
+        background-color: #f8d7da;
+        color: #721c24;
+        border: 1px solid #f5c6cb;
+    }
+
+    /* Form styling */
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+
+    .form-group label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+    }
+
+    .form-group textarea {
+        width: 100%;
+        min-height: 80px;
+        padding: 0.5rem;
+        border: 1px solid #ddd;
+        border-radius: 3px;
+        font-family: inherit;
+        resize: vertical;
+    }
+
+    /* Star rating styling */
+    .rating {
+        display: flex;
+        flex-direction: row-reverse;
+        /* You can also justify-content: center or flex-start, depending on your design */
+        justify-content: flex-end;
+    }
+
+    .rating input {
+        display: none;
+    }
+
+    .rating label {
+        cursor: pointer;
+        font-size: 2rem;
+        color: #ccc;
+        margin-right: 0.2rem;
+        /* space between stars */
+        transition: color 0.2s;
+    }
+
+    /* When a radio is checked, all labels up to that index become colored */
+    .rating input:checked~label {
+        color: orange;
+    }
+
+    /* Hover effect for star rating */
+    .rating label:hover,
+    .rating label:hover~label {
+        color: orange;
+    }
+
+    /* Submit Button */
+    .btn-submit {
+        display: inline-block;
+        background: #007bff;
+        color: #fff;
+        padding: 0.75rem 1.5rem;
+        border: none;
+        border-radius: 3px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    .btn-submit:hover {
+        background: #0056b3;
+    }
+
+    /* Review listing */
+    .review-list {
+        margin-top: 2rem;
+    }
+
+    .review-item {
+        border: 1px solid #eee;
+        padding: 1rem;
+        margin-bottom: 1rem;
+        border-radius: 3px;
+        background-color: #fafafa;
+    }
+
+    .review-item h4 {
+        margin-bottom: 0.5rem;
+    }
+
+    .review-item small {
+        color: #666;
+    }
+
+    .review-list {
+        /*add scrollbar to the div */
+        max-height: 300px;
+        overflow-y: auto;
+
+    }
+
+    .delete-button-container {
+        display: flex;
+        justify-content: flex-end;
+        margin-right: 10px;
+    }
+</style>
+
+<!-- DEBUG-VIEW START 2 APPPATH\Views\frontend\partials\nav.php -->
+</head>
+
+<body>
+
+    <!-- Site-wide demo notice -->
+    <div class="demo-banner" style="background:#B09600;color:#FFF;text-align:center;padding:8px 16px;font-size:14px;font-weight:500;">
+        <i class="fa-solid fa-circle-info" aria-hidden="true"></i>&nbsp;
+        This is a demo site — all listings, accounts and orders are sample data. &nbsp;·&nbsp; <a href="/kentswap-demo/videos/" style="color:#FFF;text-decoration:underline;">Project videos</a> &nbsp;·&nbsp; <a href="/kentswap-demo/videos/#credits" style="color:#FFF;text-decoration:underline;">Credits</a>
+    </div>
+
+        <!-- TOP NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light p-4 page-bg">
+        <div class="container-fluid w-95">
+
+            <a href="#mobileMenu" data-bs-toggle="offcanvas" class="navbar-toggler me-3" aria-controls="offcanvasLeft">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="16" viewBox="0 0 24 16" fill="none">
+                    <path d="M2.00056 2.28571H16.8577C17.1608 2.28571 17.4515 2.16531 17.6658 1.95098C17.8802 1.73665 18.0006 1.44596 18.0006 1.14286C18.0006 0.839753 17.8802 0.549063 17.6658 0.334735C17.4515 0.120408 17.1608 0 16.8577 0H2.00056C1.69745 0 1.40676 0.120408 1.19244 0.334735C0.978109 0.549063 0.857702 0.839753 0.857702 1.14286C0.857702 1.44596 0.978109 1.73665 1.19244 1.95098C1.40676 2.16531 1.69745 2.28571 2.00056 2.28571ZM0.857702 8C0.857702 7.6969 0.978109 7.40621 1.19244 7.19188C1.40676 6.97755 1.69745 6.85714 2.00056 6.85714H22.572C22.8751 6.85714 23.1658 6.97755 23.3801 7.19188C23.5944 7.40621 23.7148 7.6969 23.7148 8C23.7148 8.30311 23.5944 8.59379 23.3801 8.80812C23.1658 9.02245 22.8751 9.14286 22.572 9.14286H2.00056C1.69745 9.14286 1.40676 9.02245 1.19244 8.80812C0.978109 8.59379 0.857702 8.30311 0.857702 8ZM0.857702 14.8571C0.857702 14.554 0.978109 14.2633 1.19244 14.049C1.40676 13.8347 1.69745 13.7143 2.00056 13.7143H12.2863C12.5894 13.7143 12.8801 13.8347 13.0944 14.049C13.3087 14.2633 13.4291 14.554 13.4291 14.8571C13.4291 15.1602 13.3087 15.4509 13.0944 15.6653C12.8801 15.8796 12.5894 16 12.2863 16H2.00056C1.69745 16 1.40676 15.8796 1.19244 15.6653C0.978109 15.4509 0.857702 15.1602 0.857702 14.8571Z" fill="currentColor"></path>
+                </svg>
+            </a>
+
+
+            <!-- Brand on the left -->
+            <a class="navbar-brand ms-3" href="/kentswap-demo/">
+                <img src="/kentswap-demo/images/logo.png" alt="KentSwap" width="150">
+            </a>
+
+            <!-- <a class="mobile-cart" data-bs-toggle="offcanvas" href="#offcanvasShopping" role="button" aria-controls="offcanvasShopping">
+                <i class=" bi bi-cart me-1"></i>
+            </a> -->
+
+
+
+                            <a class="mobile-notify position-relative text-decoration-none" data-bs-toggle="offcanvas" href="#offcanvasAccount" role="button" aria-controls="offcanvasAccount">
+                    <i class="fa fa-user me-1 fs-5"></i>
+                </a>
+
+            
+            <!-- Navbar items -->
+            <div class="collapse navbar-collapse">
+
+
+                <ul class="navbar-nav middle-nav mb-2 mb-lg-0">
+                    <li class="nav-item w-75">
+                        <div class="categories-search-container d-flex align-items-center w-100">
+
+                            <!-- Search bar -->
+                            <form class="d-flex flex-grow-1 align-items-center search-bar" method="get" action="/kentswap-demo/search/">
+                                <!-- <input type="hidden" name="search-category" id="search-category" value="" /> -->
+                                 
+                                <div class="position-relative">
+                                    <input class="rounded-pill w-100" type="text" value="" name="search" autocomplete="off" id="searchInput" placeholder="Search anything" aria-label="Search">
+                                    <div id="suggestions" class="dropdown-menu w-100"></div>
+                                </div>
+
+                                <!-- All Categories dropdown -->
+                                <select class="form-select form-select-sm mx-2 rounded-pill" aria-label="Select category" name="search-category" style="width: auto;">
+
+                                    <option value="all">All Categories</option>
+                                    <option value="1">Accessories</option><option value="2">Electronics</option><option value="3">Fashion</option><option value="4">Books</option><option value="5">Toys &amp; Games</option><option value="6">Clothes &amp; Shoes</option><option value="7">Health &amp; Beauty</option><option value="8">Others</option>
+                                </select>
+
+                                <button class="btn btn-light rounded-pill px-4" type="submit" name="search-submit">
+                                    <i class="bi bi-search"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </li>
+                </ul>
+
+
+                <!-- RIGHT: “Help” + “Account” + “Shopping” -->
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item me-3">
+                        <a class="nav-link btn help rounded-pill px-4" href="/kentswap-demo/contact-us" style="color: #fff !important;">
+                            Help
+                        </a>
+                    </li>
+                                            <li class="nav-item me-3">
+                            <a class="nav-link" data-bs-toggle="offcanvas" href="#offcanvasAccount" role="button" aria-controls="offcanvasAccount">
+                                <i class="bi bi-person me-1"></i>Login/Register
+                            </a>
+                        </li>
+
+                    
+
+
+
+                    
+                    
+                        <li class="nav-item">
+                            <a class="nav-link position-relative" data-bs-toggle="offcanvas" href="#offcanvasShopping" role="button" aria-controls="offcanvasShopping">
+
+                                <i class="bi bi-cart me-1"></i>
+
+                                <!-- Position the badge absolutely relative to the parent -->
+                                <span class="basket-count badge bg-danger rounded-circle 
+                 position-absolute top-2 start-70 translate-middle">0</span>
+                            </a>
+                        </li>
+
+                                    </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+    <!-- MOBILE SEARCH BAR SECTION -->
+    <section class="search-bar-section page-bg ">
+
+        <div class="container  d-flex justify-content-center align-items-center">
+            <div class="row w-100">
+                <div class="col-12 ">
+                    <div class="search-bar rounded-pill d-flex align-items-center px-3 py-2 shadow-sm bg-white">
+
+
+                        <form class="d-flex flex-grow-1 align-items-center search-bar" method="get" action="/kentswap-demo/search/">
+
+                            <input type="text" name="search" value="" class="border-0 rounded-pill" placeholder="Search anything" aria-label="Search">
+
+
+                            <select class="form-select border-0 rounded-pill me-3" name="search-category" aria-label="Select category" style="width: auto;">
+                                <option value="all">All Categories</option>
+                                <option value="1">Accessories</option><option value="2">Electronics</option><option value="3">Fashion</option><option value="4">Books</option><option value="5">Toys &amp; Games</option><option value="6">Clothes &amp; Shoes</option><option value="7">Health &amp; Beauty</option><option value="8">Others</option>
+                            </select>
+
+                            <button class="btn border-0 bg-transparent" type="submit" name="search-submit">
+                                <i class="bi bi-search fs-5"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu bg-white vh-100 w-100 p-4 position-fixed top-0 start-0 overflow-auto collapse" id="topNavbar" style="z-index: 1050;">
+        <!-- Close Button -->
+        <div class="d-flex justify-content-end">
+            <button class="btn-close fs-4" id="closeMenu"></button>
+        </div>
+
+        <!-- Menu Items -->
+        <ul class="list-unstyled mt-3">
+            <!-- Home -->
+            <li class="menu-item border-bottom py-2">
+                <div class="d-flex justify-content-between align-items-center">
+                    <a href="/kentswap-demo/" class="text-dark text-decoration-none fw-bold">Home</a>
+                </div>
+            </li>
+
+            <!-- Shop -->
+            <li class="menu-item border-bottom py-2">
+                <div class="d-flex justify-content-between align-items-center">
+                    <a href="#" class="text-dark text-decoration-none fw-bold">Categories</a>
+                    <button class="btn btn-toggle" data-bs-toggle="collapse" data-bs-target="#shopSubmenu" aria-expanded="false">
+                        <i class="bi bi-plus"></i>
+                    </button>
+                </div>
+                <ul id="shopSubmenu" class="collapse list-unstyled ps-4 mt-2">
+                                            
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/accessories" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-shoe.png" alt="" loading="lazy">
+                                        
+                                    </div>
+                                    <span class="link">Accessories</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/electronics" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-art.png" alt="" loading="lazy">
+                                        
+                                    </div>
+                                    <span class="link">Electronics</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/fashion" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-home.png" alt="" loading="lazy">
+                                        
+                                    </div>
+                                    <span class="link">Fashion</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/books" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-books.jpg" alt="" loading="lazy">
+                                        
+                                    </div>
+                                    <span class="link">Books</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/toys-games" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-toys.jpg" alt="" loading="lazy">
+                                        
+                                    </div>
+                                    <span class="link">Toys &amp; Games</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/clothes-shoes" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-clothes.jpg" alt="" loading="lazy">
+                                        
+                                    </div>
+                                    <span class="link">Clothes &amp; Shoes</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/health-beauty" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-health.jpg" alt="" loading="lazy">
+                                        
+                                    </div>
+                                    <span class="link">Health &amp; Beauty</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/others" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-others.jpg" alt="" loading="lazy">
+                                        
+                                    </div>
+                                    <span class="link">Others</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                                    </ul>
+            </li>
+
+            <!-- Additional sections omitted for brevity -->
+        </ul>
+    </div>
+
+    <!-- SECONDARY NAV (categories displayed horizontally) -->
+    <nav class="secondary-nav page-bg p-1  ">
+
+        <div class="header-bottom line tf-md-hidden">
+            <div class="container-fluid">
+                <div class="wrapper-header d-flex justify-content-between align-items-center">
+                    <div class="box-left">
+                        <div class="tf-list-categories">
+                            <a href="#" class="categories-title rounded-pill">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                    <path d="M4.83416 0H1.61897C0.726277 0 0 0.726277 0 1.61897V4.83416C0 5.72685 0.726277 6.45312 1.61897 6.45312H4.83416C5.72685 6.45312 6.45312 5.72685 6.45312 4.83416V1.61897C6.45312 0.726277 5.72685 0 4.83416 0ZM5.35938 4.83416C5.35938 5.12375 5.12375 5.35938 4.83416 5.35938H1.61897C1.32937 5.35938 1.09375 5.12375 1.09375 4.83416V1.61897C1.09375 1.32937 1.32937 1.09375 1.61897 1.09375H4.83416C5.12375 1.09375 5.35938 1.32937 5.35938 1.61897V4.83416ZM12.3594 0H9.1875C8.28286 0 7.54688 0.735984 7.54688 1.64062V4.8125C7.54688 5.71714 8.28286 6.45312 9.1875 6.45312H12.3594C13.264 6.45312 14 5.71714 14 4.8125V1.64062C14 0.735984 13.264 0 12.3594 0ZM12.9062 4.8125C12.9062 5.11405 12.6609 5.35938 12.3594 5.35938H9.1875C8.88595 5.35938 8.64062 5.11405 8.64062 4.8125V1.64062C8.64062 1.33908 8.88595 1.09375 9.1875 1.09375H12.3594C12.6609 1.09375 12.9062 1.33908 12.9062 1.64062V4.8125ZM4.83416 7.54688H1.61897C0.726277 7.54688 0 8.27315 0 9.16584V12.381C0 13.2737 0.726277 14 1.61897 14H4.83416C5.72685 14 6.45312 13.2737 6.45312 12.381V9.16584C6.45312 8.27315 5.72685 7.54688 4.83416 7.54688ZM5.35938 12.381C5.35938 12.6706 5.12375 12.9062 4.83416 12.9062H1.61897C1.32937 12.9062 1.09375 12.6706 1.09375 12.381V9.16584C1.09375 8.87625 1.32937 8.64062 1.61897 8.64062H4.83416C5.12375 8.64062 5.35938 8.87625 5.35938 9.16584V12.381ZM12.3594 7.54688H9.1875C8.28286 7.54688 7.54688 8.28286 7.54688 9.1875V12.3594C7.54688 13.264 8.28286 14 9.1875 14H12.3594C13.264 14 14 13.264 14 12.3594V9.1875C14 8.28286 13.264 7.54688 12.3594 7.54688ZM12.9062 12.3594C12.9062 12.6609 12.6609 12.9062 12.3594 12.9062H9.1875C8.88595 12.9062 8.64062 12.6609 8.64062 12.3594V9.1875C8.64062 8.88595 8.88595 8.64062 9.1875 8.64062H12.3594C12.6609 8.64062 12.9062 8.88595 12.9062 9.1875V12.3594Z" fill="currentColor"></path>
+                                </svg>
+                                Shop By Categories <i class="icon icon-arrow-down p-1" style="font-size:8px;"></i>
+                            </a>
+
+
+                            <div class="list-categories-inner toolbar-shop-mobile">
+                                <ul class="nav-ul-mb" id="wrapper-menu-navigation">
+
+                                                                            
+                                            <li class="nav-mb-item">
+                                                <a href="/kentswap-demo/categories/accessories" class="tf-category-link mb-menu-link ">
+                                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                                    <div class="image">
+                                                                                                                    <img src="/kentswap-demo/images/products/cat-shoe.png" alt="" loading="lazy">
+                                                        
+                                                    </div>
+                                                    <span class="link">Accessories</span>
+                                                                                                    </a>
+                                                                                            </li>
+
+                                        
+                                            <li class="nav-mb-item">
+                                                <a href="/kentswap-demo/categories/electronics" class="tf-category-link mb-menu-link ">
+                                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                                    <div class="image">
+                                                                                                                    <img src="/kentswap-demo/images/products/cat-art.png" alt="" loading="lazy">
+                                                        
+                                                    </div>
+                                                    <span class="link">Electronics</span>
+                                                                                                    </a>
+                                                                                            </li>
+
+                                        
+                                            <li class="nav-mb-item">
+                                                <a href="/kentswap-demo/categories/fashion" class="tf-category-link mb-menu-link ">
+                                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                                    <div class="image">
+                                                                                                                    <img src="/kentswap-demo/images/products/cat-home.png" alt="" loading="lazy">
+                                                        
+                                                    </div>
+                                                    <span class="link">Fashion</span>
+                                                                                                    </a>
+                                                                                            </li>
+
+                                        
+                                            <li class="nav-mb-item">
+                                                <a href="/kentswap-demo/categories/books" class="tf-category-link mb-menu-link ">
+                                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                                    <div class="image">
+                                                                                                                    <img src="/kentswap-demo/images/products/cat-books.jpg" alt="" loading="lazy">
+                                                        
+                                                    </div>
+                                                    <span class="link">Books</span>
+                                                                                                    </a>
+                                                                                            </li>
+
+                                        
+                                            <li class="nav-mb-item">
+                                                <a href="/kentswap-demo/categories/toys-games" class="tf-category-link mb-menu-link ">
+                                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                                    <div class="image">
+                                                                                                                    <img src="/kentswap-demo/images/products/cat-toys.jpg" alt="" loading="lazy">
+                                                        
+                                                    </div>
+                                                    <span class="link">Toys &amp; Games</span>
+                                                                                                    </a>
+                                                                                            </li>
+
+                                        
+                                            <li class="nav-mb-item">
+                                                <a href="/kentswap-demo/categories/clothes-shoes" class="tf-category-link mb-menu-link ">
+                                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                                    <div class="image">
+                                                                                                                    <img src="/kentswap-demo/images/products/cat-clothes.jpg" alt="" loading="lazy">
+                                                        
+                                                    </div>
+                                                    <span class="link">Clothes &amp; Shoes</span>
+                                                                                                    </a>
+                                                                                            </li>
+
+                                        
+                                            <li class="nav-mb-item">
+                                                <a href="/kentswap-demo/categories/health-beauty" class="tf-category-link mb-menu-link ">
+                                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                                    <div class="image">
+                                                                                                                    <img src="/kentswap-demo/images/products/cat-health.jpg" alt="" loading="lazy">
+                                                        
+                                                    </div>
+                                                    <span class="link">Health &amp; Beauty</span>
+                                                                                                    </a>
+                                                                                            </li>
+
+                                        
+                                            <li class="nav-mb-item">
+                                                <a href="/kentswap-demo/categories/others" class="tf-category-link mb-menu-link ">
+                                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                                    <div class="image">
+                                                                                                                    <img src="/kentswap-demo/images/products/cat-others.jpg" alt="" loading="lazy">
+                                                        
+                                                    </div>
+                                                    <span class="link">Others</span>
+                                                                                                    </a>
+                                                                                            </li>
+
+                                        
+                                    
+                                </ul>
+                                <div class="categories-bottom">
+                                    <a href="/kentswap-demo/categories" class="tf-btn btn-line collection-other-link"><span>View All Categories</span><i class="icon icon-arrow1-top-left"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <nav class="box-navigation">
+                            <ul class="box-nav-ul d-flex align-items-center justify-content-center gap-30">
+                                <li class="menu-item">
+                                    <a href="/kentswap-demo/trending" class="item-link  ">Trending</a>
+                                </li>
+
+                                <li class="menu-item">
+                                    <a href="/kentswap-demo/categories/health-beauty" class="item-link  ">Health &amp; Beauty</a>
+                                </li>
+
+                                <li class="menu-item">
+                                    <a href="/kentswap-demo/categories/fashion" class="item-link  ">Fashion</a>
+                                </li>
+
+                                <li class="menu-item">
+                                    <a href="/kentswap-demo/categories/electronics" class="item-link">Electronics</a>
+                                  
+                                </li>
+                                <li class="menu-item">
+                                    <a href="/kentswap-demo/categories/books" class="item-link">Books</a>
+                                </li>
+                                <li class="menu-item position-relative">
+                                    <a href="/kentswap-demo/categories/electronics" class="item-link">Phones</a>
+
+                                </li>
+
+
+                                <li class="menu-item">
+                                    <a href="/kentswap-demo/categories/toys-games" class="item-link"> Toys &amp; Games</a>
+                                </li>
+
+
+                            </ul>
+                        </nav>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </nav>
+
+
+    <!-- OFFCANVAS SHOPPING CART -->
+
+    <div class="offcanvas offcanvas-end" style="max-height: 500px;" tabindex="-1" id="offcanvasShopping" aria-labelledby="offcanvasShoppingLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasShoppingLabel">Shopping Cart</h5>
+            <!-- Optional close button (Bootstrap provides this by default) -->
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+
+            <div class="cart-item cart-empty" style="display: block;">
+
+                <div class="flex-grow-1 text-center">
+                    <strong>Your Shopping Bag is Empty</strong>
+                    <div class="text-gold">Add items to it now</div>
+                </div>
+
+            </div>
+
+            <div class="cart-items">
+                <!-- Cart items will be added here -->
+
+                <ul id="cart-items" class="list-group"></ul>
+
+
+                <div class="cart-subtotal-row">
+                    <div>
+                        <strong>Subtotal</strong>
+                    </div>
+                    <div>
+                        <strong class="text-gold"> £<span id="cart-total">0.00</span></strong>
+                    </div>
+                </div>
+
+                <div class="cart-buttons">
+                    <a href="/kentswap-demo/cart" class="btn btn-outline-success mt-2">View Cart</a>
+                    <!-- <button class="btn btn-outline-dark mt-2" onclick="emptyCart()">Empty Cart</button> -->
+                    <a href="/kentswap-demo/checkout" class="btn btn-outline-dark button-green  mt-2 checkout-btn" onclick="checkout()">Checkout</a>
+                </div>
+
+
+
+            </div>
+
+        </div>
+    </div>
+
+
+
+    <!-- OFFCANVAS NOTIFICATION -->
+    <div class="offcanvas offcanvas-end" style="max-height: 400px;" tabindex="-1" id="offcanvasNotifications" aria-labelledby="offcanvasNotificationsLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNotificationsLabel">Notifications</h5>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body p-3">
+           
+            <div id="notification-list" class="list-group
+                    ">
+            </div>
+           
+            <!-- View All Notifications Button -->
+            <div class="text-center mt-3">
+                <a href="/kentswap-demo/mykentswap/notification" class="btn btn-outline-dark w-100">View All Notifications</a>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- OFFCANVAS ACCOUNT (Login/Sign-up) -->
+    <div class="offcanvas offcanvas-end login-offcanvas" tabindex="-1" id="offcanvasAccount" aria-labelledby="offcanvasAccountLabel" style="max-height: 430px;">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasAccountLabel">Welcome</h5>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body">
+            <!-- Login form -->
+            <div id="loginMessage"></div>
+            <form id="ajaxLoginForm" class="needs-validation" novalidate="">
+                <input type="hidden" name="csrf_test_name" value="bc0caf48a400dc88621fa90f763627f7">                <div class="mb-3">
+                    <label for="identifier" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="identifier" name="identifier" placeholder="name@kent.ac.uk" pattern="^[a-zA-Z0-9._%+-]+@kent\.ac\.uk$" required="">
+                    <div class="invalid-feedback">Please enter a valid University of Kent email address ending with @kent.ac.uk.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="password" name="password" placeholder="Enter your password">
+                    <div class="invalid-feedback">Password is required.</div>
+                </div>
+
+
+                <div class="mb-3 d-flex justify-content-between align-items-center">
+                    <div>
+                        <input type="checkbox" id="rememberMe">
+                        <label for="rememberMe" class="ms-1">Remember Me</label>
+                    </div>
+                    <a href="/kentswap-demo/forgot-password" class="small text-muted">Forgot password?</a>
+                </div>
+
+                <!-- Gradient button -->
+                <button type="submit" class="btn w-100 mb-3 button-purple">
+                    Login
+                </button>
+            </form>
+
+            <!-- OR divider (optional) -->
+            <!-- <div class="text-center my-3">
+                <span class="text-muted">OR</span>
+            </div> -->
+
+            <!-- Sign-up link -->
+            <div class="text-center">
+                <!-- <p class="mb-2">New here?</p> -->
+                <a href="/kentswap-demo/create-account" class="btn btn-outline-dark w-100">
+                    Create an account
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+<!-- DEBUG-VIEW ENDED 2 APPPATH\Views\frontend\partials\nav.php -->
+
+
+<!-- HERO SECTION -->
+<section class="hero-section p-5 mb-2 ">
+    <div class="container">
+        <h1 class="product-title">Leather Laptop Sleeve 13-inch</h1>
+        <p class="breadcrumbs">
+    <strong><a href="/kentswap-demo/">Home</a> /
+    <strong><a href="/kentswap-demo/categories/accessories">Accessories</a> /
+    <strong>Leather Laptop Sleeve 13-inch</strong>
+</strong></strong></p><strong><strong>
+
+    </strong></strong></div><strong><strong>
+</strong></strong></section><strong><strong>
+
+<!-- MAIN CONTENT -->
+<div class="content-wrapper mb-5">
+
+
+    <div class="container mt-5">
+        <div class="row ">
+            <div class="col-md-6 text-center">
+                <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item">
+                            <a data-fancybox="gallery" id="main_image" href="/kentswap-demo/uploads/products/ksseed01.jpg"><img src="/kentswap-demo/uploads/products/ksseed01.jpg" class="d-block w-100" alt="Leather Laptop Sleeve 13-inch">
+                            </a>
+                        </div>
+                                                                                    <div class="carousel-item active">
+                                    <a data-fancybox="gallery" id="main_image" href="/kentswap-demo/uploads/products/ksseed01.jpg"> <img src="/kentswap-demo/uploads/products/ksseed01.jpg" class="d-block w-100" alt="Leather Laptop Sleeve 13-inch" data-image="/kentswap-demo/uploads/products/ksseed01.jpg"></a>
+                                </div>
+                            
+                        
+
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+                                    <div class="thumbnail mt-3 d-flex align-items-center justify-content-start" style="overflow:hidden !important;">
+                        <img src="/kentswap-demo/uploads/products/ksseed01.jpg" onclick="changeSlide(0)" alt="Leather Laptop Sleeve 13-inch" data-image="/kentswap-demo/uploads/products/ksseed01.jpg">
+                                                    <img src="/kentswap-demo/uploads/products/ksseed01.jpg" onclick="changeSlide(1)" alt="Thumbnail Leather Laptop Sleeve 13-inch" data-image="/kentswap-demo/uploads/products/ksseed01.jpg">
+                            <!-- <img src="https://via.placeholder.com/300" onclick="changeSlide(1)" alt="Thumbnail 2">
+                    <img src="https://via.placeholder.com/300" onclick="changeSlide(2)" alt="Thumbnail 3"> -->
+                                                </div>
+                            </div>
+            <div class="col-md-6">
+                <h3>Leather Laptop Sleeve 13-inch</h3>
+                <p><label class="badge bg-secondary badge-md ">Same Day Shipping</label> <label class="badge bg-secondary badge-md ">Free Return</label> <label class="badge bg-secondary badge-md ">Free Shipping</label></p>
+
+                <div class="mt-4">
+
+                    <!-- if user is logged in and is owner of the product -->
+                                            <a class="btn btn-sm btn-primary text-decoration-none me-3" href="/kentswap-demo/profile/user/3">Seller's other items</a>
+
+                        <!--report product-->
+                        
+                        <!--report product-->
+                        
+                                        <!--admin actions-->
+                                    </div>
+                <!-- <div class="rating-stars">&#9733; &#9733; &#9733; &#9733; &#9734; <span class="text-muted">4.5 from 392 Reviews</span></div> -->
+                <div class="product-rating mt-3">
+                    <div id="reviewstars">
+                        <span style="color: lightgray; font-size: 24px;">★</span><span style="color: lightgray; font-size: 24px;">★</span><span style="color: lightgray; font-size: 24px;">★</span><span style="color: lightgray; font-size: 24px;">★</span><span style="color: lightgray; font-size: 24px;">★</span> from 0 Customers                    </div>
+                    <!-- <span>★★★★☆</span> 5 Customer Reviews -->
+                </div>
+                <h4 class="mt-2" style="font-size:31px;">£12.50</h4>
+                <ul class="list-unstyled" style="font-size: 16px; line-height: 2;">
+                    <!-- <li><i class="fa fa-check-circle"></i> Free Return</li>
+                    <li><i class="fa fa-check-circle"></i> Free Shipping</li> -->
+                    <!-- <li><i class="fa fa-check-circle"></i> Chat with us 24 hours</li> -->
+                    <li><strong>SKU</strong>: KS4F2A9C</li>
+                    <li><strong>Category</strong>: <a href="/kentswap-demo/categories/accessories">Accessories</a></li>
+                    <li><strong>Condition</strong>: Used</li>
+                                            <li><strong>Availability</strong>: 1 in stock</li>
+                                    </ul>
+
+
+                <div class="d-flex align-items-center mb-3 ">
+                    <!-- Replace with your logo image -->
+                    <img src="/kentswap-demo/images/user-profile-default.png" alt="Seller Logo" class="rounded-circle me-2" style="width:40px; height:40px;">
+                    <div>
+                        <div class="fw-bold">
+                            <a href="/kentswap-demo/profile/user/3" style="text-decoration: none; color: #333 !important;">Seller</a>
+                            <!-- <span class="text-muted">• Business</span> -->
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+
+
+
+                <!-- <p><span class="text-primary">1,241 Sold in the last 24 hours</span></p> -->
+                <!-- <div class="d-flex align-items-center mb-3">
+                    <button class="btn btn-outline-secondary" onclick="decreaseQuantity()">-</button>
+                    <input type="number" min="1" id="quantity" class="quantity-input text-center mx-2 p-2 form-control" value="1">
+                    <button class="btn btn-outline-secondary" onclick="increaseQuantity()">+</button>
+                </div>
+                <button class="btn btn-primary">Buy it Now</button>
+                <button class="btn btn-outline-primary">Add to Cart</button>
+                <button class="btn btn-outline-secondary">Watch this item</button> -->
+
+                
+                    <div class=" mt-4">
+                        <div class="row">
+                            <!-- Quantity Selector -->
+                                                            <div class="col-md-3 d-flex align-items-center justify-content-center mb-3">
+                                    <button class="btn btn-outline-secondary" onclick="decreaseQuantity()">-</button>
+                                    <input type="number" min="1" id="quantity" class="quantity-input text-center mx-2 p-2 form-control" value="1">
+                                    <button class="btn btn-outline-secondary" onclick="increaseQuantity()">+</button>
+                                </div>
+
+                                <!-- Add to Cart Button -->
+                                <div class="col-md-3 mb-3 d-flex justify-content-center">
+                                    <a data-bs-toggle="offcanvas" data-image="ksseed01.jpg" data-quantity="1" data-price="12.50" data-id="1" data-sku="ks4f2a9c" data-name="Leather Laptop Sleeve 13-inch" href="#offcanvasShopping" role="button" aria-controls="offcanvasShopping" class="btn btn-primary add-to-cart-btn  w-100 btn-sm">Add to Cart</a>
+                                </div>
+
+                                <!-- Buy it Now Button -->
+                                <div class="col-md-3 mb-3 d-flex justify-content-center">
+                                    <button onclick="buyNow(this);" class="btn  btn-outline-success w-100 btn-sm" data-image="ksseed01.jpg" data-quantity="1" data-price="12.50" data-id="1" data-sku="ks4f2a9c" data-name="Leather Laptop Sleeve 13-inch">Buy Now</button>
+                                </div>
+                            
+                            <!-- Watch this item Button -->
+                            <div class="col-md-3 mb-3 d-flex justify-content-center">
+                                <button class="btn btn-outline-primary w-100 btn-sm favorite-btn" data-product-id="1"> <i class="far fa-heart"></i> <span class="text">Add to wishlist</span></button>
+                            </div>
+                        </div>
+                    </div>
+                
+
+                
+
+
+
+
+
+                <!-- Social Share -->
+                <div class="social-share mt-3">
+                    <span>Share:</span>
+                    <!-- <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="twitter"><i class="bi bi-twitter"></i></a>
+                    <span class="wishlist"><i class="bi bi-heart"></i></span> -->
+                    <a href="#" class="facebook" onclick="shareOnFacebook(event)"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="linkedin" onclick="shareOnLinkedIn(event)"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="twitter" onclick="shareOnTwitter(event)"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="twitter" id="shareBtn"><i class="fas fa-share-alt"></i></a>
+                </div>
+
+
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Additional Detail Section -->
+    <section class="additional-detail">
+        <div class="container">
+
+            <!-- Tabs Navigation -->
+            <ul class="nav nav-tabs justify-content-center" id="productTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <a class="nav-link active" id="description-tab" data-bs-toggle="tab" href="#description" role="tab" aria-controls="description" aria-selected="true" tabindex="-1">Description</a>
+                </li>
+                <!-- <li class="nav-item" role="presentation">
+                    <a class="nav-link" id="additional-info-tab" data-bs-toggle="tab" href="#additional-info" role="tab" aria-controls="additional-info" aria-selected="false">Additional Information</a>
+                </li> -->
+                <li class="nav-item" role="presentation">
+                    <a class="nav-link" id="reviews-tab" data-bs-toggle="tab" href="#reviews" role="tab" aria-controls="reviews" aria-selected="false" tabindex="-1">Reviews [<span class="review_count">0</span>]</a>
+                </li>
+            </ul>
+
+
+            <!-- Tabs Content -->
+            <div class="tab-content mt-4" id="productTabsContent">
+                <div class="tab-pane fade show active" id="description" role="tabpanel" aria-labelledby="description-tab">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <p class="description-text">Genuine leather sleeve, fits 13" MacBook or similar. Light wear on corners.</p>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <!-- <div class="tab-pane fade" id="additional-info" role="tabpanel" aria-labelledby="additional-info-tab">
+                    <p>Additional information about the product, such as dimensions, weight, material, and care instructions, would go here.</p>
+                </div> -->
+
+                <div class="tab-pane fade" id="reviews" role="tabpanel" aria-labelledby="reviews-tab">
+
+                    <!-- Review form -->
+                                                                        <p><a href="/kentswap-demo/login">Login</a> to leave a review.</p>
+                                            
+                    <!-- Existing Reviews -->
+                    <div class="mt-4">
+                        <h6 class="mb-3">All Customer Reviews </h6>
+                        <!-- add scroll-->
+                        <div id="reviewList" class="review-list">
+                                                            <p>No reviews yet.</p>
+                                                    </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- Related Products Section -->
+            <section class="related-products">
+            <div class="container">
+                <h4 class=" mb-5">Similar items</h4>
+                <div class="col-md-12">
+                    <div class="row">
+                        
+                            <div class="col-md-2">
+                                <a href="/kentswap-demo/product/ks7b3e1d">
+                                    <div class="product-card  flex-column" style="border-radius: 10px; border:1px solid #eee; text-align: left;">
+                                        <img src="/kentswap-demo/uploads/products/ksseed02.jpg" alt="Casio F-91W Digital Watch" class="img-fluid" style="border-radius: 10px;">
+                                        <div class="product-name ">Casio F-91W Dig...</div>
+                                        <div class="product-price mt-auto"> £15.00</div>
+                                    </div>
+                                </a>
+                            </div>
+
+                        
+                            <div class="col-md-2">
+                                <a href="/kentswap-demo/product/ks9c4f2e">
+                                    <div class="product-card  flex-column" style="border-radius: 10px; border:1px solid #eee; text-align: left;">
+                                        <img src="/kentswap-demo/uploads/products/ksseed03.jpg" alt="Canvas Tote Bag" class="img-fluid" style="border-radius: 10px;">
+                                        <div class="product-name ">Canvas Tote Bag</div>
+                                        <div class="product-price mt-auto"> £6.00</div>
+                                    </div>
+                                </a>
+                            </div>
+
+                        
+                            <div class="col-md-2">
+                                <a href="/kentswap-demo/product/ks5e7d2f">
+                                    <div class="product-card  flex-column" style="border-radius: 10px; border:1px solid #eee; text-align: left;">
+                                        <img src="/kentswap-demo/uploads/products/ksseed25.jpg" alt="Fossil Leather Wallet" class="img-fluid" style="border-radius: 10px;">
+                                        <div class="product-name ">Fossil Leather ...</div>
+                                        <div class="product-price mt-auto"> £10.00</div>
+                                    </div>
+                                </a>
+                            </div>
+
+                        
+                            <div class="col-md-2">
+                                <a href="/kentswap-demo/product/ks9a1c8b">
+                                    <div class="product-card  flex-column" style="border-radius: 10px; border:1px solid #eee; text-align: left;">
+                                        <img src="/kentswap-demo/uploads/products/ksseed26.jpg" alt="Compact Umbrella" class="img-fluid" style="border-radius: 10px;">
+                                        <div class="product-name ">Compact Umbrell...</div>
+                                        <div class="product-price mt-auto"> £4.00</div>
+                                    </div>
+                                </a>
+                            </div>
+
+                                            </div>
+                </div>
+                <!-- <div class="text-center mt-4">
+                <a href="#" class="view-more-btn">View More</a>
+            </div> -->
+            </div>
+        </section>
+    
+
+
+</div>
+
+
+<!-- Report Modal -->
+<div class="modal fade" id="reportModal" tabindex="-1" aria-labelledby="reportModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="reportModalLabel">Report Product</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="reportForm">
+                    <input type="hidden" id="reportProductId" name="product_id">
+                    <div class="mb-3">
+                        <label for="reason" class="form-label">Reason for Reporting</label>
+                        <textarea class="form-control" id="reason" name="reason" rows="3" required=""></textarea>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary" onclick="submitReport()">Submit Report</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- DEBUG-VIEW START 4 APPPATH\Views\frontend\partials\footer.php -->
+<!-- FOOTER -->
+<footer class="pt-4 pb-2 mt-auto">
+    <div class="container">
+        <div class="row">
+            <!-- Brand / Location info -->
+            <div class="col-12 col-md-3 mb-4 footer-column">
+
+                <p class="mb-1">
+                </p><div class="mb-2" style="margin-left:-3px;"><img src="/kentswap-demo/images/logo.png" alt="KentSwap" width="120"></div>
+                University of Kent, <br>
+                Canterbury, Kent<br>
+                England CT2 7NZ
+                <p></p>
+                <!-- Social icons -->
+                <div class="social-icons mt-3">
+                    <a href="#" class="facebook"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#" class="twitter"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="#" class="linkedin"><i class="fab fa-linkedin fa-lg"></i></a>
+                    <a href="#" class="instagram"><i class="fab fa-instagram fa-lg"></i></a>
+                </div>
+            </div>
+
+            <!-- Shop -->
+            <div class="col-12 col-md-2 mb-4 footer-column">
+                <h6 class="footer-title">Get to Know Us</h6>
+                <ul>
+                    <li><a href="/kentswap-demo/product/all" class="footer-link">Products</a></li>
+                    <li><a href="/kentswap-demo/contact-us" class="footer-link">Contact us</a></li>
+                    <li><a href="/kentswap-demo/about-us" class="footer-link">About us</a></li>
+
+                                            <li><a href="/kentswap-demo/login" class="footer-link">Login</a></li>
+                        <li><a href="/kentswap-demo/create-account" class="footer-link">Sign up</a></li>
+                                    </ul>
+            </div>
+
+            <!-- Top Category -->
+            <div class="col-12 col-md-2 mb-4 footer-column">
+                <h6 class="footer-title">Top Categories</h6>
+                <ul>
+                    <li><a href="/kentswap-demo/trending" class="footer-link">Trending</a></li>
+                    <li><a href="/kentswap-demo/categories/electronics" class="footer-link">Electronics</a></li>
+                    <li><a href="/kentswap-demo/categories/health-beauty" class="footer-link">Health &amp; Beauty</a></li>
+                    <li><a href="/kentswap-demo/categories/toys-games" class="footer-link">Toys &amp; Games </a></li>
+                    <li><a href="/kentswap-demo/categories/others" class="footer-link">Others</a></li>
+                </ul>
+            </div>
+
+            <!-- Quick links -->
+            <div class="col-12 col-md-2 mb-4 footer-column">
+                <h6 class="footer-title">Quick Links</h6>
+                <ul>
+                    <li><a href="/kentswap-demo/terms-of-service" class="footer-link">Terms of Service</a></li>
+                    <li><a href="/kentswap-demo/refund-policy" class="footer-link">Refund Policy</a></li>
+                    <li><a href="/kentswap-demo/shipping-policy" class="footer-link">Delivery Policy</a></li>
+                    <li><a href="/kentswap-demo/privacy-policy" class="footer-link">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Download App -->
+            <div class="col-12 col-md-2 mb-4 footer-column">
+                <h6 class="footer-title">Download App</h6>
+                <p>Download our mobile app:</p>
+                <div class="mt-2">
+                    <a href="#" class="d-block mb-2">
+                        <img src="/kentswap-demo/images/appstore.png" alt="App Store">
+                    </a>
+                    <a href="#" class="d-block">
+                        <img src="/kentswap-demo/images/googleplay.png" alt="Google Play">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="row align-items-center justify-content-between py-3 ">
+            <!-- Left side -->
+            <div class="col-auto">
+                © 2026 KentSwap. All rights reserved.
+            </div>
+
+            <!-- Right side (Scroll to top) -->
+            <div class="col-auto">
+                <a href="#" class="text-muted">
+                    Scroll to top
+                    <i class="bi bi-arrow-up ms-1"></i> <!-- or your preferred icon -->
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<!--include toolbar -->
+<!-- DEBUG-VIEW START 3 APPPATH\Views\frontend\mykentswap\partials\toolbar.php -->
+<!-- toolbar-bottom -->
+<style>
+    .toolbar-item:hover {
+        /* Change the color on hover */
+        color: #007bff; /* or any color you prefer */
+        transition: color 0.3s ease; /* smooth transition */
+        background-color: slategrey;
+    }
+    
+    .toolbar-item:hover .toolbar-icon {
+        /* Optional: Add transform effect to the icon */
+        transform: scale(1.5);
+        transition: transform 0.3s ease;
+    }
+    
+</style>
+<div class="tf-toolbar-bottom type-1150 bg-light py-3">
+    <div class="container">
+        <div class="row justify-content-around text-center">
+
+
+            <div class="col-auto">
+                <a href="/kentswap-demo/" class="toolbar-item text-decoration-none">
+                    <div class="toolbar-icon">
+                        <i class="bi bi-house"></i>
+                    </div>
+                    <div class="toolbar-label mt-1">Home</div>
+                </a>
+            </div>
+
+            <!-- <div class="col-2">
+                <a href="#login" data-bs-toggle="modal" class="toolbar-item text-decoration-none">
+                    <div class="toolbar-icon">
+                        <i class="bi bi-search"></i>
+                    </div>
+                    <div class="toolbar-label mt-1">Search</div>
+                </a>
+            </div> -->
+
+            <div class="col-auto">
+                <a href="#toolbarShopmb" data-bs-toggle="offcanvas" aria-controls="offcanvasLeft" class="toolbar-item text-decoration-none">
+                    <div class="toolbar-icon">
+                        <i class="bi bi-grid"></i>
+                    </div>
+                    <div class="toolbar-label mt-1">Categories</div>
+                </a>
+            </div>
+
+
+            <div class="col-auto">
+                <a href="/kentswap-demo/mykentswap/product/sell" class="toolbar-item text-decoration-none">
+                    <div class="toolbar-icon">
+                        <i class="bi bi-plus-circle"></i>
+                    </div>
+                    <div class="toolbar-label mt-1">Sell</div>
+                </a>
+            </div>
+
+
+            <!-- <div class="col-2 position-relative">
+                <a href="wishlist.html" class="toolbar-item text-decoration-none">
+                    <div class="toolbar-icon position-relative">
+                        <i class="bi bi-heart"></i>
+                        <span class="toolbar-count badge bg-danger rounded-circle position-absolute top-0 start-100 translate-middle">0</span>
+                    </div>
+                    <div class="toolbar-label mt-1">Wishlist</div>
+                </a>
+            </div> -->
+
+            
+
+                            <div class="col-auto">
+                    <a data-bs-toggle="offcanvas" href="#offcanvasAccount" role="button" aria-controls="offcanvasAccount" class="toolbar-item text-decoration-none">
+                        <div class="toolbar-icon">
+                            <i class="bi bi-person"></i>
+                        </div>
+                        <div class="toolbar-label mt-1">Login</div>
+                    </a>
+                </div>
+            
+
+        </div>
+    </div>
+</div>
+
+
+<!-- /toolbar-bottom -->
+
+
+<!-- toolbarShopmb -->
+<div class="offcanvas offcanvas-start canvas-mb toolbar-shop-mobile" id="toolbarShopmb">
+    <span class="icon-close icon-close-popup fa fa-times" data-bs-dismiss="offcanvas" aria-label="Close"></span>
+    <div class="mb-canvas-content">
+        <div class="mb-body">
+
+                        <div class="list-categories-inner toolbar-shop-mobile">
+                <ul class="nav-ul-mb" id="wrapper-menu-navigation">
+
+                                            
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/accessories" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-shoe.png" alt="">
+                                        
+                                    </div>
+                                    <span class="link">Accessories</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/electronics" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-art.png" alt="">
+                                        
+                                    </div>
+                                    <span class="link">Electronics</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/fashion" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-home.png" alt="">
+                                        
+                                    </div>
+                                    <span class="link">Fashion</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/books" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-books.jpg" alt="">
+                                        
+                                    </div>
+                                    <span class="link">Books</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/toys-games" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-toys.jpg" alt="">
+                                        
+                                    </div>
+                                    <span class="link">Toys &amp; Games</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/clothes-shoes" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-clothes.jpg" alt="">
+                                        
+                                    </div>
+                                    <span class="link">Clothes &amp; Shoes</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/health-beauty" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-health.jpg" alt="">
+                                        
+                                    </div>
+                                    <span class="link">Health &amp; Beauty</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                            <li class="nav-mb-item">
+                                <a href="/kentswap-demo/categories/others" class="tf-category-link mb-menu-link ">
+                                    <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                    <div class="image">
+                                                                                    <img src="/kentswap-demo/images/products/cat-others.jpg" alt="">
+                                        
+                                    </div>
+                                    <span class="link">Others</span>
+                                                                    </a>
+                                                            </li>
+
+                        
+                    
+                </ul>
+             
+            </div>
+        </div>
+    </div>
+    <div class="mb-bottom">
+        <a href="/kentswap-demo/categories" class="tf-btn fw-5 btn-line">View all collection<i class="icon icon-arrow1-top-left"></i></a>
+    </div>
+</div>
+
+<!-- /toolbarShopmb -->
+<!-- DEBUG-VIEW ENDED 3 APPPATH\Views\frontend\mykentswap\partials\toolbar.php -->
+
+
+<!-- toolbarShopmb -->
+<div class="offcanvas offcanvas-start canvas-mb toolbar-shop-mobile" id="toolbarShopmb">
+    <span class="icon-close icon-close-popup fa fa-times" data-bs-dismiss="offcanvas" aria-label="Close"></span>
+    <div class="mb-canvas-content">
+        <div class="mb-body">
+            <ul class="nav-ul-mb" id="wrapper-menu-navigation">
+
+                                    
+                        <li class="nav-mb-item">
+                            <a href="/kentswap-demo/categories/accessories" class="tf-category-link mb-menu-link ">
+                                <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                <div class="image">
+                                                                            <img src="/kentswap-demo/images/products/cat-shoe.png" alt="">
+                                    
+                                </div>
+                                <span class="link">Accessories</span>
+                                                            </a>
+                                                    </li>
+
+                    
+                        <li class="nav-mb-item">
+                            <a href="/kentswap-demo/categories/electronics" class="tf-category-link mb-menu-link ">
+                                <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                <div class="image">
+                                                                            <img src="/kentswap-demo/images/products/cat-art.png" alt="">
+                                    
+                                </div>
+                                <span class="link">Electronics</span>
+                                                            </a>
+                                                    </li>
+
+                    
+                        <li class="nav-mb-item">
+                            <a href="/kentswap-demo/categories/fashion" class="tf-category-link mb-menu-link ">
+                                <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                <div class="image">
+                                                                            <img src="/kentswap-demo/images/products/cat-home.png" alt="">
+                                    
+                                </div>
+                                <span class="link">Fashion</span>
+                                                            </a>
+                                                    </li>
+
+                    
+                        <li class="nav-mb-item">
+                            <a href="/kentswap-demo/categories/books" class="tf-category-link mb-menu-link ">
+                                <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                <div class="image">
+                                                                            <img src="/kentswap-demo/images/products/cat-books.jpg" alt="">
+                                    
+                                </div>
+                                <span class="link">Books</span>
+                                                            </a>
+                                                    </li>
+
+                    
+                        <li class="nav-mb-item">
+                            <a href="/kentswap-demo/categories/toys-games" class="tf-category-link mb-menu-link ">
+                                <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                <div class="image">
+                                                                            <img src="/kentswap-demo/images/products/cat-toys.jpg" alt="">
+                                    
+                                </div>
+                                <span class="link">Toys &amp; Games</span>
+                                                            </a>
+                                                    </li>
+
+                    
+                        <li class="nav-mb-item">
+                            <a href="/kentswap-demo/categories/clothes-shoes" class="tf-category-link mb-menu-link ">
+                                <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                <div class="image">
+                                                                            <img src="/kentswap-demo/images/products/cat-clothes.jpg" alt="">
+                                    
+                                </div>
+                                <span class="link">Clothes &amp; Shoes</span>
+                                                            </a>
+                                                    </li>
+
+                    
+                        <li class="nav-mb-item">
+                            <a href="/kentswap-demo/categories/health-beauty" class="tf-category-link mb-menu-link ">
+                                <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                <div class="image">
+                                                                            <img src="/kentswap-demo/images/products/cat-health.jpg" alt="">
+                                    
+                                </div>
+                                <span class="link">Health &amp; Beauty</span>
+                                                            </a>
+                                                    </li>
+
+                    
+                        <li class="nav-mb-item">
+                            <a href="/kentswap-demo/categories/others" class="tf-category-link mb-menu-link ">
+                                <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                <div class="image">
+                                                                            <img src="/kentswap-demo/images/products/cat-others.jpg" alt="">
+                                    
+                                </div>
+                                <span class="link">Others</span>
+                                                            </a>
+                                                    </li>
+
+                    
+                
+            </ul>
+        </div>
+        <div class="mb-bottom">
+            <a href="/kentswap-demo/categories" class="tf-btn fw-5 btn-line">View All Collections<i class="icon icon-arrow1-top-left"></i></a>
+        </div>
+    </div>
+</div>
+<!-- /toolbarShopmb -->
+
+
+
+<!-- mobile menu -->
+<div class="offcanvas offcanvas-start canvas-mb" id="mobileMenu">
+    <span class="icon-close  icon-close-popup fa fa-times " data-bs-dismiss="offcanvas" aria-label="Close"></span>
+    <div class="mb-canvas-content">
+        <div class="mb-body">
+            <ul class="nav-ul-mb" id="wrapper-menu-navigation">
+                <li class="nav-mb-item">
+                    <a href="/kentswap-demo/" class=" mb-menu-link current">
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li class="nav-mb-item">
+                    <a href="/kentswap-demo/about-us" class=" mb-menu-link ">
+                        <span>About us</span>
+                    </a>
+                </li>
+                <li class="nav-mb-item">
+                    <a href="#dropdown-menu-two" class="collapsed mb-menu-link current" data-bs-toggle="collapse" aria-expanded="true" aria-controls="dropdown-menu-two">
+                        <span>Categories</span>
+                        <span class="btn-open-sub"></span>
+                    </a>
+                    <div id="dropdown-menu-two" class="collapse">
+                        <ul class="sub-nav-menu" id="sub-menu-navigation">
+
+                                                            
+                                    <li class="nav-mb-item">
+                                        <a href="/kentswap-demo/categories/accessories" class="tf-category-link mb-menu-link ">
+                                            <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                            <span class="link">Accessories</span>
+                                                                                    </a>
+                                                                            </li>
+
+                                
+                                    <li class="nav-mb-item">
+                                        <a href="/kentswap-demo/categories/electronics" class="tf-category-link mb-menu-link ">
+                                            <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                            <span class="link">Electronics</span>
+                                                                                    </a>
+                                                                            </li>
+
+                                
+                                    <li class="nav-mb-item">
+                                        <a href="/kentswap-demo/categories/fashion" class="tf-category-link mb-menu-link ">
+                                            <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                            <span class="link">Fashion</span>
+                                                                                    </a>
+                                                                            </li>
+
+                                
+                                    <li class="nav-mb-item">
+                                        <a href="/kentswap-demo/categories/books" class="tf-category-link mb-menu-link ">
+                                            <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                            <span class="link">Books</span>
+                                                                                    </a>
+                                                                            </li>
+
+                                
+                                    <li class="nav-mb-item">
+                                        <a href="/kentswap-demo/categories/toys-games" class="tf-category-link mb-menu-link ">
+                                            <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                            <span class="link">Toys &amp; Games</span>
+                                                                                    </a>
+                                                                            </li>
+
+                                
+                                    <li class="nav-mb-item">
+                                        <a href="/kentswap-demo/categories/clothes-shoes" class="tf-category-link mb-menu-link ">
+                                            <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                            <span class="link">Clothes &amp; Shoes</span>
+                                                                                    </a>
+                                                                            </li>
+
+                                
+                                    <li class="nav-mb-item">
+                                        <a href="/kentswap-demo/categories/health-beauty" class="tf-category-link mb-menu-link ">
+                                            <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                            <span class="link">Health &amp; Beauty</span>
+                                                                                    </a>
+                                                                            </li>
+
+                                
+                                    <li class="nav-mb-item">
+                                        <a href="/kentswap-demo/categories/others" class="tf-category-link mb-menu-link ">
+                                            <!-- class="tf-category-link mb-menu-link" data-bs-toggle="collapse" aria-expanded="true" aria-controls="cate-menu-one" -->
+                                            <span class="link">Others</span>
+                                                                                    </a>
+                                                                            </li>
+
+                                
+                            
+                        </ul>
+                    </div>
+                </li>
+
+
+
+
+
+            </ul>
+            <div class="mb-other-content mt-2">
+                <!-- <h6 class="mb-2" style="border-bottom: 1px solid #eee;;">My Account</h6> -->
+                <div class="d-flex group-icon">
+                                            <a href="/kentswap-demo/login" class="site-nav-icon button-purple rounded-pill"><i class="fa fa-user"></i>Login</a>
+                        <a href="/kentswap-demo/create-account" class="site-nav-icon button-purple rounded-pill"><i class="fa fa-key"></i>Sign Up</a>
+                                    </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- /mobile menu -->
+
+
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+<!-- Bootstrap JS (and its dependencies) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Toastr JS -->
+<script src="https://cdn.jsdelivr.net/npm/toastr@2.1.4/build/toastr.min.js"></script>
+<script>
+    toastr.options = {
+        "closeButton": true, // Show a close button
+        "debug": false, // Disable debug mode
+        "newestOnTop": true, // Display new notifications on top
+        "progressBar": false, // Show a progress bar
+        "positionClass": "toast-bottom-right", // Position of the notification
+
+        "preventDuplicates": true, // Prevent duplicate messages
+        "onclick": null, // Callback function when clicked
+        "showDuration": "100", // Time in ms for the toast to appear
+        "hideDuration": "1000", // Time in ms for the toast to disappear
+        "timeOut": "5000", // Duration before toast disappears
+        "extendedTimeOut": "1000", // Additional time when hovered
+        "showEasing": "swing", // Animation easing for showing
+        "hideEasing": "linear", // Animation easing for hiding
+        "showMethod": "fadeIn", // Effect when showing
+        "hideMethod": "fadeOut" // Effect when hiding
+    };
+</script>
+
+<style>
+    .toast-success {
+        background-color: indigo !important;
+        color: white !important;
+        /* Adjust text color for better visibility */
+    }
+</style>
+
+<!-- Toastr css -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastr@2.1.4/build/toastr.min.css">
+
+
+
+<script>
+    //initialize login field remember me
+    if (document.getElementById("rememberMe")) {
+        if (localStorage.getItem("remember") === "true") {
+            document.getElementById("rememberMe").checked = true;
+            document.getElementById("identifier").value = localStorage.getItem("email");
+            document.getElementById("password").value = localStorage.getItem("password");
+        } else {
+            //delete stored email and password
+            localStorage.removeItem("email");
+            localStorage.removeItem("password");
+            localStorage.removeItem("remember");
+        }
+    }
+
+
+
+    $(document).ready(function() {
+
+
+        $("#searchInput").on("keyup", function() {
+            let query = $(this).val();
+
+            if (query.length < 2) {
+                $("#suggestions").hide();
+                return;
+            }
+
+            $.ajax({
+                url: "/kentswap-demo/search-suggestions",
+                type: "GET",
+                data: {
+                    q: query
+                },
+                dataType: "json",
+                success: function(data) {
+                    let suggestionBox = $("#suggestions");
+                    suggestionBox.empty().show();
+
+                    if (data.length > 0) {
+                        $.each(data, function(index, item) {
+                            suggestionBox.append('<a href="/kentswap-demo/product/' + item.sku + '"><div class="dropdown-item suggestion-item">' + item.title + '</div></a>');
+                        });
+                    }
+                }
+            });
+        });
+
+        // Click event for suggestions
+        $(document).on("click", ".suggestion-item", function() {
+            $("#searchInput").val($(this).text());
+            $("#suggestions").hide();
+        });
+
+        // Hide suggestions when clicking outside
+        $(document).click(function(e) {
+            if (!$(e.target).closest("#searchInput, #suggestions").length) {
+                $("#suggestions").hide();
+            }
+        });
+
+        // Initialize Owl Carousel
+        $('.handpicked-carousel').owlCarousel({
+            loop: false,
+            margin: 16,
+            nav: true, // show nav arrows
+            dots: false,
+            // Use Font Awesome icons or text for nav
+            navText: [
+                '<i class="fas fa-chevron-left"></i>',
+                '<i class="fas fa-chevron-right"></i>'
+            ],
+            responsive: {
+                0: {
+                    items: 1
+                },
+                576: {
+                    items: 2
+                },
+                768: {
+                    items: 3
+                },
+                992: {
+                    items: 5
+                },
+                1200: {
+                    items: 6
+                }
+            }
+        });
+
+        $('.category-carousel').owlCarousel({
+            loop: false,
+            margin: 16,
+            nav: true, // show prev/next arrows
+            dots: false,
+            navText: [
+                '<i class="fas fa-chevron-left"></i>',
+                '<i class="fas fa-chevron-right"></i>'
+            ],
+            responsive: {
+                0: {
+                    items: 2
+                },
+                576: {
+                    items: 3
+                },
+                768: {
+                    items: 4
+                },
+                992: {
+                    items: 5
+                },
+                1200: {
+                    items: 6
+                }
+            }
+        });
+
+        // Toggle favorite icon (heart)
+        $('.favorite-icon').click(function() {
+            // find the <i> inside this icon container
+            $(this).find('i').toggleClass('far fa-heart fas fa-heart');
+            // Optionally, change color or do something else
+        });
+
+        $('.favorite-icon1').click(function() {
+            // find the <i> inside this icon container
+            $(this).find('i').toggleClass('far fa-heart fas fa-heart');
+            // Optionally, change color or do something else
+        });
+
+        // Very simple JS to toggle submenus on click
+        document.querySelectorAll('.dropdown-submenu > .dropdown-item').forEach(function(elem) {
+            elem.addEventListener('click', function(e) {
+                e.preventDefault(); // prevent navigation
+                e.stopPropagation(); // avoid closing the entire dropdown
+                // Toggle .show on the parent .dropdown-submenu
+                this.parentElement.classList.toggle('show');
+            });
+        });
+
+
+        // Get all dropdown items
+        const dropdownItems = document.querySelectorAll('.dropdown-item');
+
+        // Input field to store the selected category
+        const searchCategoryInput = document.getElementById('search-category');
+
+        // Add click event to each dropdown item
+        dropdownItems.forEach(item => {
+            item.addEventListener('click', function(event) {
+                // event.preventDefault(); // Prevent default behavior of the anchor tag
+
+                // Get the selected value from the data-value attribute
+                const selectedValue = this.getAttribute('data-value');
+
+                // Update the input field value
+                searchCategoryInput.value = selectedValue;
+
+                // Optionally, update the dropdown toggle text to show the selected category
+                const dropdownToggle = document.getElementById('shopByCategoriesDropdown');
+                dropdownToggle.textContent = selectedValue;
+            });
+        });
+
+    });
+
+
+    $(document).ready(function() {
+
+
+
+
+        $('#ajaxLoginForm').on('submit', function(e) {
+            e.preventDefault();
+
+            // Validate form inputs
+            if (!this.checkValidity()) {
+                this.classList.add('was-validated');
+                return;
+            }
+
+            // Gather form data
+            const formData = {
+                identifier: $('#identifier').val(),
+                password: $('#password').val(),
+                csrf_test_name: $('input[name="csrf_test_name"]').val(),
+            };
+
+            rememberMe();
+
+            // AJAX request
+            $.ajax({
+                url: '/kentswap-demo/api/ajaxloginauth', // Authentication endpoint
+                method: 'POST', // HTTP method
+                data: formData, // Data from the form
+                dataType: 'json', // Expect JSON response
+                success: function(response) {
+                    if (response.success) {
+                        if (response['2fa']) {
+                            // Redirect to the 2FA page
+                            $('#loginMessage').html('<div class="alert alert-success">Login successful! Redirecting to 2FA...</div>');
+                            setTimeout(() => {
+                                window.location.href = '/kentswap-demo/two-factor';
+                            }, 1000);
+                        } else {
+                            // Reload the page on a successful login
+                            $('#loginMessage').html('<div class="alert alert-success">Login successful! Reloading...</div>');
+                            setTimeout(() => {
+                                window.location.reload(); // Reloads the current page
+                            }, 1000);
+                        }
+                    } else {
+                        if (response.captcha) {
+                            // Redirect to the login page if captcha is required
+                            $('#loginMessage').html('<div class="alert alert-danger">Invalid login! Captcha required. Redirecting...</div>');
+                            setTimeout(() => {
+                                window.location.href = '/kentswap-demo/login';
+                            }, 1000);
+                        } else {
+                            // Display an error message
+                            $('#loginMessage').html(`<div class="alert alert-danger">${response.message}</div>`);
+                        }
+                    }
+                },
+                error: function() {
+                    $('#loginMessage').html('<div class="alert alert-danger">An error occurred. Please try again later.</div>');
+                    // window.location.reload(); // Reloads the current page
+                },
+            });
+
+        });
+
+
+
+        // Open Mobile Menu
+
+        document.addEventListener("DOMContentLoaded", function() {
+            const menuToggle = document.getElementById("menuToggle");
+            const closeMenu = document.getElementById("closeMenu");
+            const mobileMenu = document.getElementById("topNavbar");
+
+            // Open Menu
+            menuToggle.addEventListener("click", function() {
+                mobileMenu.classList.add("show");
+                document.body.classList.add("menu-open");
+            });
+
+            // Close Menu
+            closeMenu.addEventListener("click", function() {
+                mobileMenu.classList.remove("show");
+                document.body.classList.remove("menu-open");
+            });
+
+            // Close menu on outside click (optional)
+            document.addEventListener("click", function(e) {
+                if (!mobileMenu.contains(e.target) && !menuToggle.contains(e.target)) {
+                    mobileMenu.classList.remove("show");
+                    document.body.classList.remove("menu-open");
+                }
+            });
+        });
+
+        //toggle search-bar-section
+
+        document.addEventListener("DOMContentLoaded", function() {
+            const searchToggle = document.getElementById("searchToggle");
+            const closeSearch = document.getElementById("closeSearch");
+            const searchSection = document.getElementById("search-bar-section");
+
+            // Open Search
+            searchToggle.addEventListener("click", function() {
+                searchSection.classList.add("show");
+                document.body.classList.add("search-open");
+            });
+
+            // Close Search
+            closeSearch.addEventListener("click", function() {
+                searchSection.classList.remove("show");
+                document.body.classList.remove("search-open");
+            });
+
+            // Close search on outside click (optional)
+            document.addEventListener("click", function(e) {
+                if (!searchSection.contains(e.target) && !searchToggle.contains(e.target)) {
+                    searchSection.classList.remove("show");
+                    document.body.classList.remove("search-open");
+                }
+            });
+        });
+
+    });
+
+
+
+    // Function to get cart from cookies
+    // Function to get cart data from localStorage
+    // function getCart() {
+    //     //use cookie instead of localStorage
+    //     let cart = JSON.parse(localStorage.getItem('cartItems'));
+    //     //loop through cart 
+
+    //     return cart != null ? cart : [];
+    // }
+
+    function getCart() {
+        let cartCookie = document.cookie.split('; ').find(row => row.startsWith('cartItems='));
+        return cartCookie ? JSON.parse(decodeURIComponent(cartCookie.split('=')[1])) : [];
+    }
+
+
+
+    function rememberMe() {
+        let remember = document.getElementById('rememberMe');
+        let email = document.getElementById('identifier');
+        let password = document.getElementById('password');
+
+        if (remember.checked) {
+            if (email.value.length > 0 && password.value.length > 0) {
+                localStorage.setItem('email', email.value);
+                localStorage.setItem('remember', 'true');
+                localStorage.setItem('password', password.value);
+            }
+        } else {
+            localStorage.removeItem('email');
+            localStorage.removeItem('remember');
+            localStorage.removeItem('password');
+        }
+    }
+
+
+
+    // Function to save cart to localStorage and optionally to the database
+    // function saveCart(cart) {
+    //     // Save to localStorage
+    //     localStorage.setItem('cartItems', JSON.stringify(cart));
+
+    //     // Optionally save to the database
+    //     /*
+    //     $.ajax({
+    //         url: '/kentswap-demo/cart/save-cart', // Change to your actual server endpoint
+    //         type: 'POST',
+    //         contentType: 'application/json',
+    //         data: JSON.stringify({ cart: cart }),
+    //         success: function(response) {
+    //             console.log("Cart saved successfully!");
+    //         },
+    //         error: function(error) {
+    //             console.error("Error:", error);
+    //         }
+    //     });
+    //     */
+    // }
+
+    function saveCart(cart) {
+        document.cookie = `cartItems=${encodeURIComponent(JSON.stringify(cart))}; path=/; max-age=86400`; // 1 day
+    }
+
+
+
+    function emptyCart() {
+        //confirm
+        if (!confirm('Are you sure you want to empty the cart?')) {
+            return;
+        }
+        // localStorage.removeItem('cartItems');
+        document.cookie = 'cartItems=; path=/; max-age=0';
+        saveCart([]);
+        updateCartUI();
+        //if cart is empty show .cart-empty
+        if (document.getElementById('cart-items')) {
+            if (getCart().length == 0) {
+                document.querySelector('.cart-empty').style.display = 'block';
+            } else {
+                document.querySelector('.cart-empty').style.display = 'none';
+            }
+        }
+
+        //remove the table .cart-table 
+        if (document.getElementById('cart-table')) {
+            //remove the table tbody
+            document.getElementById('cart-table').querySelector('tbody').innerHTML = '<tr><td colspan="5" class="text-center">Your cart is empty</td></tr>';
+            updateGrandTotal();
+        }
+
+        manageBasketCount();
+
+    }
+
+    function buyNow(event) {
+        //add the item to cart then redirect to cart page
+        // let button = event.target.closest('.add-to-cart-btn');
+        let productId = event.getAttribute('data-id');
+        let productName = event.getAttribute('data-name');
+        let productPrice = parseFloat(event.getAttribute('data-price'));
+        let image = event.getAttribute('data-image');
+        let qty = $('#quantity').val() ? parseInt($('#quantity').val()) : 1;
+        let sku = event.getAttribute('data-sku');
+
+        if (qty < 1) {
+            toastr.error('Quantity must be at least 1');
+            return;
+        }
+
+
+        let cart = getCart();
+        let existingItem = cart.find(item => item !== null && item.id === productId);
+
+
+        if (existingItem) {
+            let qty = $('#quantity').val() ? parseInt($('#quantity').val()) : existingItem.quantity;
+            if ($('#quantity').val()) {
+                existingItem.quantity = qty;
+            } else {
+                existingItem.quantity++;
+            }
+            //existingItem.quantity++;
+        } else {
+            cart.push({
+                id: productId,
+                name: productName,
+                sku: sku,
+                price: productPrice,
+                image_url: image,
+                quantity: qty
+            });
+        }
+
+        saveCart(cart);
+        updateCartUI();
+
+        //redirect to cart page
+        window.location.href = '/kentswap-demo/cart';
+
+    }
+
+    // Function to add item to cart
+    function addToCart(event) {
+        event.preventDefault();
+        let button = event.target.closest('.add-to-cart-btn');
+        let productId = button.getAttribute('data-id');
+        let productName = button.getAttribute('data-name');
+        let productPrice = parseFloat(button.getAttribute('data-price'));
+        let image = button.getAttribute('data-image');
+        let qty = $('#quantity').val() ? parseInt($('#quantity').val()) : 1;
+        let sku = button.getAttribute('data-sku');
+
+        if (qty < 1) {
+            toastr.error('Quantity must be at least 1');
+            return;
+        }
+
+
+        let cart = getCart();
+        let existingItem = cart.find(item => item !== null && item.id === productId);
+
+
+        if (existingItem) {
+            let qty = $('#quantity').val() ? parseInt($('#quantity').val()) : existingItem.quantity;
+            if ($('#quantity').val()) {
+                existingItem.quantity = qty;
+            } else {
+                existingItem.quantity++;
+            }
+            //existingItem.quantity++;
+        } else {
+            cart.push({
+                id: productId,
+                name: productName,
+                sku: sku,
+                price: productPrice,
+                image_url: image,
+                quantity: qty
+            });
+        }
+
+        saveCart(cart);
+        updateCartUI();
+
+        //hide .cart-empty
+        if (document.getElementById('cart-items')) {
+            if (getCart().length > 0) {
+                document.querySelector('.cart-empty').style.display = 'none';
+            }
+        }
+        //notify
+        toastr.success('Item added to cart successfully');
+        manageBasketCount();
+    }
+
+    // function addToCart1(event) {
+    //     event.preventDefault();
+    //     let button = event.target.closest('.add-to-cart');
+    //     let productId = button.getAttribute('data-id');
+    //     let productName = button.getAttribute('data-name');
+    //     let productPrice = parseFloat(button.getAttribute('data-price'));
+
+
+    //     let cart = getCart();
+    //     let existingItem = cart.find(item => item.id === productId);
+
+
+    //     if (existingItem) {
+    //         existingItem.quantity++;
+    //     } else {
+    //         cart.push({
+    //             id: productId,
+    //             name: productName,
+    //             price: productPrice,
+    //             quantity: 1
+    //         });
+    //     }
+
+    //     saveCart(cart);
+    //     updateCartUI();
+    // }
+
+    // Function to update cart UI
+    function updateCartUI() {
+
+        let cart = getCart();
+        let cartItemsContainer = document.getElementById('cart-items');
+        let cartTotal = 0;
+        cartItemsContainer.innerHTML = '';
+
+        //alert(cart.length);
+
+        cart.forEach(item => {
+            if (item != null) {
+                cartTotal += item.price * item.quantity;
+                cartItemsContainer.innerHTML += `
+                <li class="list-group-item d-flex justify-content-between align-items-center cart-item" id="cart-row-${item.id}">
+
+                <div
+                    class="cart-item-img"
+                    style="background-image: url('/kentswap-demo/uploads/products/${item.image_url}');"></div>
+                <div class="flex-grow-1">
+                    <strong><a href="/kentswap-demo/product/${item.sku}">${item.name}</a></strong>
+                    <div class="text-gold">${item.quantity} x  £${item.price}</div> <!--* item.quantity-->
+                </div>
+               
+                <button class="btn-remove ms-2" onclick="deleteItem(${item.id})">
+                    <i class="bi bi-x-circle fs-5 text-secondary"></i>
+                </button>
+                  
+                </li>`;
+            }
+        });
+
+        document.getElementById('cart-total').innerText = cartTotal.toFixed(2);
+
+    }
+
+    function manageBasketCount() {
+        let cart = getCart();
+        let cartTotal = cart.length;
+        $('.basket-count').html(cartTotal);
+    }
+
+    function getQuantityByID(id) {
+        let cart = getCart();
+        let item = cart.find(item => item.id === id);
+        $('#quantity').val(item ? item.quantity : 1);
+        // return item ? item.quantity : 0;
+    }
+
+    // function updateCartCookieByID(id, quantity) {
+    //     let cart = getCart();
+    //     let item = cart.find(item => item.id === id);
+    //     if (item) {
+    //         item.quantity = quantity;
+    //         saveCart(cart);
+    //         updateCartUI();
+    //     }
+    // }
+
+
+
+    function deleteItem(id) {
+        //confirm if the user wants to delete the item
+        let confirmed = confirm('Are you sure you want to delete this item from your cart?');
+        if (!confirmed) {
+            return;
+        }
+        cart = getCart();
+        //remove the item from the cart
+        cart = cart.filter(item => item.id != id);
+        saveCart(cart);
+        //remove the item from the table
+        if (document.getElementById('row-' + id)) {
+            document.getElementById('row-' + id).remove();
+        }
+
+        if (document.getElementById('cart-row-' + id)) {
+            document.getElementById('cart-row-' + id).remove();
+        }
+
+        //remove cart-item from cart
+        let cartItems = document.querySelectorAll('.cart-item');
+        cartItems.forEach(item => {
+            if (item.querySelector('.btn-remove')) {
+                if (item.querySelector('.btn-remove').getAttribute('data-id') == id) {
+                    item.remove();
+                }
+                saveCart(cart);
+                updateCartUI();
+                updateGrandTotal();
+            }
+        });
+
+
+        //if cart is empty show .cart-empty
+        if (document.getElementById('cart-items')) {
+            if (getCart().length == 0) {
+                document.querySelector('.cart-empty').style.display = 'block';
+                saveCart(cart);
+                updateCartUI();
+                updateGrandTotal();
+            } else {
+                document.querySelector('.cart-empty').style.display = 'none';
+            }
+        }
+        manageBasketCount();
+        updateGrandTotal();
+    }
+
+
+    // Initialize cart UI
+    if (document.getElementById('cart-items') !== null && document.querySelector('.cart-empty') !== null) {
+        document.addEventListener('DOMContentLoaded', updateCartUI);
+    }
+    //if cart is empty hide .cart-empty
+    if (document.getElementById('cart-items')) {
+        if (getCart().length == 0) {
+            document.querySelector('.cart-empty').style.display = 'block';
+        } else {
+            document.querySelector('.cart-empty').style.display = 'none';
+        }
+    }
+    // document.addEventListener('DOMContentLoaded', updateCartUI);
+
+    //initialize item quantity #quantity
+    if (document.getElementById('quantity') !== null && document.querySelector('.add-to-cart-btn') !== null) {
+        document.addEventListener('DOMContentLoaded', getQuantityByID($('.add-to-cart-btn').attr('data-id')));
+        // document.getElementById('quantity').addEventListener('change', function() {
+        //     updateCartCookieByID($('.add-to-cart-btn').attr('data-id'), parseInt(this.value));
+        // });
+    }
+
+
+
+    // Attach click event to Add to Cart button
+    if (document.querySelector('.add-to-cart-btn') !== null && document.getElementById('quantity') !== null) {
+        document.querySelector('.add-to-cart-btn').addEventListener('click', addToCart);
+    }
+
+
+    //update cart count
+    document.addEventListener('DOMContentLoaded', manageBasketCount);
+
+
+
+
+    document.addEventListener('DOMContentLoaded', function() {
+
+        document.addEventListener('click', function(event) {
+            const btn = event.target.closest('.favorite-btn'); // Ensure click is on a .favorite-btn
+            if (!btn) return;
+
+            const productId = btn.dataset.productId; // Get product ID from data attribute
+            const icon = btn.querySelector('i');
+
+            $.ajax({
+                url: '/kentswap-demo/api/toggle-wishlist',
+                type: 'POST',
+                data: {
+                    product_id: productId
+                },
+                dataType: 'json',
+                success: function(response) {
+                    if (response.status === 'added') {
+                        icon.classList.remove('far');
+                        icon.classList.add('fas');
+                        $('.favorite-btn .text').text('Remove wishlist');
+                        $('.favorite-btn.btn').removeClass('btn-outline-primary').addClass('btn-outline-danger');
+                        toastr.success('Product added to wishlist');
+                    } else if (response.status === 'removed') {
+                        icon.classList.remove('fas');
+                        icon.classList.add('far');
+                        $('.favorite-btn .text').text('Add to wishlist');
+                        $('.favorite-btn.btn').removeClass('btn-outline-danger').addClass('btn-outline-primary');
+                        toastr.info('Product removed from wishlist');
+
+                    } else if (response.status === 'login') {
+                        toastr.warning('Please login to add to wishlist');
+                    } else {
+                        toastr.error(response.message);
+                    }
+                },
+                error: function() {
+                    toastr.error('An error occurred. Please try again.');
+                }
+            });
+        });
+
+
+        // Share functionality
+        if (document.getElementById('shareBtn') != null) {
+            const shareBtn = document.getElementById('shareBtn');
+            shareBtn.addEventListener('click', function() {
+                if (navigator.share) {
+                    navigator.share({
+                            title: $('.product-title').text() + ' Kent Swap', //get page title
+                            url: window.location.href
+                        })
+                        .catch(error => {
+                            console.log('Error sharing:', error);
+                        });
+                } else {
+                    // Fallback for browsers that don't support Web Share API
+                    copyToClipboard(window.location.href);
+                    //showNotification('Link copied to clipboard');
+                }
+            });
+        }
+    });
+
+
+
+    //load this when page is done loading
+    window.onload = function() {
+        getWishlist();
+    };
+
+    function getWishlist() {
+        $.ajax({
+            url: '/kentswap-demo/api/check-wishlist', // Correct base_url usage
+            type: 'GET',
+            dataType: 'json',
+            success: function(response) {
+                if (response.status === 'success' && Array.isArray(response.wishlist)) {
+                    let wishlistItems = document.querySelectorAll('.favorite-btn');
+
+                    wishlistItems.forEach(item => {
+                        let productId = item.getAttribute('data-product-id');
+                        let icon = item.querySelector('i');
+
+                        // Ensure productId is properly checked
+                        if (icon && response.wishlist.includes((productId))) {
+
+                            icon.classList.remove('far');
+                            icon.classList.add('fas');
+                            $('.favorite-btn .text').text('Remove wishlist');
+                            $('.favorite-btn.btn').removeClass('btn-outline-primary').addClass('btn-outline-danger');
+                        }
+                    });
+                }
+            },
+            error: function() {
+                console.error('Failed to fetch wishlist data.');
+            }
+        });
+    }
+
+
+
+    </script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/timeago.js/4.0.2/timeago.min.js"></script>
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox/dist/jquery.fancybox.min.js"></script>
+
+<script>
+    // Update main image based on thumbnail click
+    const thumbnails = document.querySelectorAll('.thumbnail-img');
+    const main_image = document.getElementById('main_image');
+    const mainImage = document.getElementById('main-product-image');
+
+    thumbnails.forEach(thumbnail => {
+        thumbnail.addEventListener('click', function () {
+            const newImage = thumbnail.getAttribute('data-image');
+            mainImage.src = newImage;
+            main_image.href = newImage;
+        });
+    });
+
+
+    // Photo zoom using Fancybox
+    $("[data-fancybox]").fancybox();
+
+    // Quantity control
+    const decreaseButton = document.getElementById('decrease');
+    const increaseButton = document.getElementById('increase');
+    const quantityInput = document.getElementById('quantity');
+
+    if (decreaseButton) {
+        decreaseButton.addEventListener('click', function () {
+            let quantity = parseInt(quantityInput.value);
+            if (quantity > 1) {
+                quantityInput.value = quantity - 1;
+            }
+            //update data-quantity attribute
+            document.querySelector('.add-to-cart-btn').setAttribute('data-quantity', quantityInput.value);
+            //decrease quanity from cart cookie
+
+        });
+    }
+
+    if (increaseButton) {
+        increaseButton.addEventListener('click', function () {
+            let quantity = parseInt(quantityInput.value);
+            quantityInput.value = quantity + 1;
+            //update data-quantity attribute
+            document.querySelector('.add-to-cart-btn').setAttribute('data-quantity', quantityInput.value);
+        });
+    }
+
+
+    function shareOnFacebook(event) {
+        event.preventDefault();
+        const url = encodeURIComponent(window.location.href);
+        const facebookUrl = `https://www.facebook.com/sharer/sharer.php?u=${url}`;
+        window.open(facebookUrl, '_blank', 'width=600,height=400');
+    }
+
+    function shareOnLinkedIn(event) {
+        event.preventDefault();
+        const url = encodeURIComponent(window.location.href);
+        const linkedInUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${url}`;
+        window.open(linkedInUrl, '_blank', 'width=600,height=400');
+    }
+
+    function shareOnTwitter(event) {
+        event.preventDefault();
+        const url = encodeURIComponent(window.location.href);
+        const text = encodeURIComponent(document.title);
+        const twitterUrl = `https://twitter.com/intent/tweet?url=${url}&text=${text}`;
+        window.open(twitterUrl, '_blank', 'width=600,height=400');
+    }
+
+    function toggleWishlist() {
+        const wishlistIcon = document.querySelector('.wishlist i');
+        wishlistIcon.classList.toggle('active');
+    }
+
+    function increaseQuantity() {
+        let qty = document.getElementById("quantity");
+        qty.value = parseInt(qty.value) + 1;
+    }
+
+    function decreaseQuantity() {
+        let qty = document.getElementById("quantity");
+        if (parseInt(qty.value) > 1) {
+            qty.value = parseInt(qty.value) - 1;
+        }
+    }
+
+    function changeSlide(index) {
+        let carousel = new bootstrap.Carousel(document.getElementById('productCarousel'));
+        carousel.to(index);
+    }
+
+
+    function markAsSold(product_id) {
+        if (confirm('Are you sure you want to mark this item as sold?')) {
+            $.ajax({
+                url: "/kentswap-demo/api/product/mark-sold",
+                method: "POST",
+                data: {
+                    id: product_id
+                },
+                dataType: "json",
+                success: function (response) {
+                    if (response.status === 'success') {
+                        window.location.reload();
+                    } else {
+                        alert('An error occurred. Please try again.');
+                    }
+                },
+                error: function () {
+                    alert('An error occurred. Please try again.');
+                }
+            });
+        }
+    }
+
+    function deleteReview(reviewId) {
+        if (confirm("Are you sure you want to delete this review?")) {
+            // Send an AJAX request to delete the review
+            $.ajax({
+                url: '/kentswap-demo/api/user/review/delete', // Correctly pass the URL
+                method: 'POST', // Use POST method
+                data: {
+                    id: reviewId // Pass the review ID as data
+                },
+                dataType: "json",
+                success: function (response) {
+                    if (response.status === 'success') {
+                        // Reload the page or remove the review card dynamically
+                        location.reload();
+                    } else {
+                        alert("Failed to delete the review.");
+                    }
+                },
+                error: function (xhr, status, error) {
+                    console.error("Error:", error);
+                    alert("An error occurred while deleting the review.");
+                }
+            });
+        }
+    }
+
+
+
+
+    function reportProduct(productId) {
+        document.getElementById('reportProductId').value = productId; // Set the product ID in the hidden input
+        new bootstrap.Modal(document.getElementById('reportModal')).show(); // Open the modal
+        // if (confirm("Are you sure you want to report this product?")) {
+        //     // Send an AJAX request to report the product
+        //     $.ajax({
+        //         url: '/kentswap-demo/api/product/report', // Replace with your API endpoint
+        //         method: 'POST',
+        //         data: {
+        //             id: productId // Pass the product ID
+        //         },
+        //         headers: {
+        //             'Content-Type': 'application/json',
+        //             'X-Requested-With': 'XMLHttpRequest'
+        //         },
+        //         success: function(response) {
+        //             if (response.success) {
+        //                 toastr.success("Product reported successfully.");
+        //             } else {
+        //                 alert("Failed to report the product.");
+        //             }
+        //         },
+        //         error: function(xhr, status, error) {
+        //             console.error("Error:", error);
+        //             alert("An error occurred while reporting the product.");
+        //         }
+        //     });
+        // }
+    }
+
+
+
+    // Submit the report
+    function submitReport() {
+        const productId = document.getElementById('reportProductId').value;
+        const reason = document.getElementById('reason').value;
+
+        // Validate the reason
+        if (!reason) {
+            toastr.error("Please provide a reason for reporting.");
+            return;
+        }
+
+        // Send an AJAX request to submit the report
+        $.ajax({
+            url: '/kentswap-demo/api/product/report', // Replace with your API endpoint
+            method: 'POST',
+            data: {
+                id: productId,
+                reason: reason,
+                seller_id: 3            },
+            dataType: "json",
+            success: function (response) {
+                if (response.success) {
+                    toastr.success("Product reported successfully.");
+                    bootstrap.Modal.getInstance(document.getElementById('reportModal')).hide(); // Close the modal
+                    document.getElementById('reason').value = ''; // Clear the reason textarea
+                } else {
+                    toastr.error(response.message || "Failed to report the product."); // Use server-provided message or default
+                }
+            },
+            error: function (xhr, status, error) {
+                console.error("Error:", error);
+                toastr.error("An error occurred while reporting the product. Please try again.");
+            }
+        });
+    }
+    // function submitReport() {
+    //     const productId = document.getElementById('reportProductId').value;
+    //     const reason = document.getElementById('reason').value;
+
+    //     if (!reason) {
+    //         toastr.error("Please provide a reason for reporting.");
+    //         return;
+    //     }
+
+    //     // Send an AJAX request to submit the report
+    //     $.ajax({
+    //         url: '/kentswap-demo/api/product/report', // Replace with your API endpoint
+    //         method: 'POST',
+    //         data: {
+    //             id: productId,
+    //             reason: reason
+    //         },
+    //         headers: {
+    //             'Content-Type': 'application/json',
+    //             'X-Requested-With': 'XMLHttpRequest'
+    //         },
+    //         success: function (response) {
+    //             if (response.success) {
+    //                 toastr.success("Product reported successfully.");
+    //                 bootstrap.Modal.getInstance(document.getElementById('reportModal')).hide(); // Close the modal
+    //             } else {
+    //                 alert("Failed to report the product.");
+    //             }
+    //         },
+    //         error: function (xhr, status, error) {
+    //             console.error("Error:", error);
+    //             alert("An error occurred while reporting the product.");
+    //         }
+    //     });
+    // }
+
+
+
+    // CSRF token name from CodeIgniter 4, typically 'csrf_token_name'
+    const csrfName = 'csrf_test_name';
+    const csrfHash = 'bc0caf48a400dc88621fa90f763627f7';
+
+    $(document).ready(function () {
+        $('#reviewForm').on('submit', function (e) {
+            e.preventDefault(); // Prevent normal form submission
+
+            let form = $(this);
+
+            // Bootstrap validation check
+            if (!form[0].checkValidity()) {
+
+                //validate review stars
+                if (!$("input[name='rating']:checked").val()) {
+                    $('#message').html('<div class="alert alert-danger">Please select a rating.</div>');
+                    return;
+                } else {
+                    form.addClass('was-validated');
+                    $('#message').html('');
+                }
+
+
+                form.addClass('was-validated');
+                return;
+            }
+
+            //add to formData
+            form.append('<input type="hidden" name="product_id" value="1">');
+            form.append('<input type="hidden" name="seller_id" value="3">');
+
+            let formData = form.serializeArray();
+
+            $.ajax({
+                url: "/kentswap-demo/product/review/store",
+                method: "POST",
+                data: formData,
+                dataType: "json",
+                beforeSend: function () {
+                    $('#message').html('');
+                },
+                success: function (response) {
+                    if (response.status === 'success') {
+                        $('#message').html('<div class="alert alert-success">' + response.message + '</div>');
+                        form[0].reset();
+                        form.removeClass('was-validated');
+
+                        // Append new review dynamically
+                        $('#reviewList').prepend(`
+                            <div class="card my-2 p-3">
+                                <h6>Rating: ${'<i class="fas fa-star" style="color: orange; font-size: 16px;"></i>'.repeat(response.rating)}${'<span style="font-size: 16px;">&#9734;</span>'.repeat(5 - response.rating)}</h6>
+                                <p><strong>${response.name}</strong></p>
+                                <p>${response.comment}</p>
+                                <small class="text-muted">Just now</small>
+                            </div>
+                        `);
+                        //update review_count
+                        let review_count = parseInt($('.review_count').text());
+                        $('.review_count').text(review_count + 1);
+                    } else if (response.status === 'error') {
+                        let errorHtml = '<div class="alert alert-danger">' + response.message + '<br>';
+                        if (response.errors) {
+                            $.each(response.errors, function (key, value) {
+                                errorHtml += value + '<br>';
+                            });
+                        }
+                        errorHtml += '</div>';
+                        $('#message').html(errorHtml);
+                    }
+                },
+                error: function () {
+                    $('#message').html('<div class="alert alert-danger">An error occurred. Please try again.</div>');
+                }
+            });
+        });
+    });
+</script>
+
+
+<!-- DEBUG-VIEW ENDED 5 APPPATH\Views\frontend\product\product_detail.php -->
+</strong></strong></body></html>

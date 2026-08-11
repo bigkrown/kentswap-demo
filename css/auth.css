@@ -22,7 +22,7 @@ body {
 
 /* Left column styling */
 .left-col {
-  background-image: url('/images/login_bg.png');
+  background-image: url('../images/login_bg.png');
   background-size: cover;
   background-position: center;
   position: relative;
