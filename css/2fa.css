@@ -1,0 +1,390 @@
+.login-dan {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .login-dan .overlap-wrapper {
+    background-color: #ffffff;
+    width: 1440px;
+    height: 1024px;
+  }
+  
+  .login-dan .overlap {
+    position: relative;
+    height: 1024px;
+  }
+  
+  .login-dan .create-an-account {
+    position: absolute;
+    width: 720px;
+    height: 1024px;
+    top: 0;
+    left: 720px;
+  }
+  
+  .login-dan .logo {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    top: 24px;
+    left: 656px;
+    background-color: #c4c4c4;
+    border-radius: 20px;
+  }
+  
+  .login-dan .rectangle {
+    position: absolute;
+    width: 720px;
+    height: 1024px;
+    top: 0;
+    left: 1px;
+    object-fit: cover;
+  }
+  
+  .login-dan .group {
+    position: absolute;
+    width: 598px;
+    height: 128px;
+    top: 127px;
+    left: 97px;
+  }
+  
+  .login-dan .overlap-group {
+    position: relative;
+    width: 594px;
+    height: 128px;
+  }
+  
+  .login-dan .text-wrapper {
+    position: absolute;
+    width: 594px;
+    top: 0;
+    left: 0;
+    font-family: "Lato-ExtraBold", Helvetica;
+    font-weight: 800;
+    color: #000000;
+    font-size: 59.9px;
+    letter-spacing: 0;
+    line-height: 91.7px;
+  }
+  
+  .login-dan .div {
+    position: absolute;
+    width: 494px;
+    top: 92px;
+    left: 0;
+    font-family: "Lato-Regular", Helvetica;
+    font-weight: 400;
+    color: #00000099;
+    font-size: 29.9px;
+    letter-spacing: -0.60px;
+    line-height: normal;
+  }
+  
+  .login-dan .already-a-member-log {
+    position: absolute;
+    top: 945px;
+    left: 266px;
+    font-family: "Lato-Regular", Helvetica;
+    font-weight: 400;
+    color: transparent;
+    font-size: 24.8px;
+    letter-spacing: -0.50px;
+    line-height: normal;
+  }
+  
+  .login-dan .span {
+    color: #00000099;
+    letter-spacing: -0.12px;
+  }
+  
+  .login-dan .text-wrapper-2 {
+    font-family: "Lato-Medium", Helvetica;
+    font-weight: 500;
+    color: #000000;
+    letter-spacing: -0.12px;
+    text-decoration: underline;
+  }
+  
+  .login-dan .group-2 {
+    position: absolute;
+    width: 507px;
+    height: 314px;
+    top: 249px;
+    left: 811px;
+  }
+  
+  .login-dan .frame {
+    display: flex;
+    flex-direction: column;
+    width: 507px;
+    height: 243px;
+    align-items: flex-start;
+    gap: 36.98px;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  
+  .login-dan .frame-2 {
+    display: flex;
+    flex-direction: column;
+    width: 507px;
+    align-items: flex-start;
+    gap: 18.49px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .login-dan .p {
+    position: relative;
+    align-self: stretch;
+    margin-top: -1.54px;
+    font-family: "Lato-ExtraBold", Helvetica;
+    font-weight: 800;
+    color: #333333;
+    font-size: 43.1px;
+    letter-spacing: 0;
+    line-height: 51.8px;
+  }
+  
+  .login-dan .enter-the-security-wrapper {
+    display: flex;
+    width: 507px;
+    align-items: flex-start;
+    justify-content: space-around;
+    gap: 18.49px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .login-dan .enter-the-security {
+    position: relative;
+    width: 502px;
+    margin-top: -1.54px;
+    font-family: "Poppins-Regular", Helvetica;
+    font-weight: 400;
+    color: #333333;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: 24.7px;
+  }
+  
+  .login-dan .text-wrapper-3 {
+    font-family: "Poppins-Regular", Helvetica;
+    font-weight: 400;
+    color: #333333;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: 24.7px;
+  }
+  
+  .login-dan .text-wrapper-4 {
+    font-family: "Inter-Regular", Helvetica;
+  }
+  
+  .login-dan .frame-3 {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 10.79px;
+    position: relative;
+    flex: 0 0 auto;
+    margin-bottom: -0.29px;
+  }
+  
+  .login-dan .frame-4 {
+    position: relative;
+    width: 75.51px;
+    height: 86.3px;
+    background-color: #f2f2f2;
+    border-radius: 18.49px;
+    border: 1.54px solid;
+    border-color: #0c59b6;
+  }
+  
+  .login-dan .frame-5 {
+    position: relative;
+    width: 75.51px;
+    height: 86.3px;
+    background-color: #f2f2f2;
+    border-radius: 18.49px;
+    border: 1.54px solid;
+    border-color: #e7eaeb;
+  }
+  
+  .login-dan .frame-6 {
+    display: flex;
+    width: 507px;
+    height: 37px;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    top: 277px;
+    left: 0;
+  }
+  
+  .login-dan .didn-t-get-the-code {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.55px;
+    font-family: "Poppins-SemiBold", Helvetica;
+    font-weight: 600;
+    color: transparent;
+    font-size: 24.7px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login-dan .text-wrapper-5 {
+    color: #333333;
+  }
+  
+  .login-dan .text-wrapper-6 {
+    color: #0c59b6;
+  }
+  
+  .login-dan .frame-7 {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 6.16px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .login-dan .icon-clock {
+    position: relative;
+    width: 29.28px;
+    height: 29.28px;
+  }
+  
+  .login-dan .text-wrapper-7 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.54px;
+    font-family: "Poppins-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #333333;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login-dan .image {
+    position: absolute;
+    width: 758px;
+    height: 663px;
+    top: 255px;
+    left: 0;
+    object-fit: cover;
+  }
+  
+  .login-dan .div-wrapper {
+    position: absolute;
+    width: 507px;
+    height: 86px;
+    top: 636px;
+    left: 792px;
+    background-color: #000000;
+    border-radius: 14.87px;
+    overflow: hidden;
+  }
+  
+  .login-dan .text-wrapper-8 {
+    position: absolute;
+    top: 25px;
+    left: 211px;
+    font-family: "Lato-Medium", Helvetica;
+    font-weight: 500;
+    color: #ffffff;
+    font-size: 23.8px;
+    letter-spacing: -0.48px;
+    line-height: normal;
+  }
+  
+  .login-dan .header-wrapper {
+    position: absolute;
+    width: 657px;
+    height: 83px;
+    top: 44px;
+    left: 64px;
+  }
+  
+  .login-dan .header {
+    width: 657px;
+    background-color: transparent;
+  }
+  
+  .login-dan .status-bar {
+    width: 657px;
+    height: 83px;
+  }
+  
+  .login-dan .overlap-group-2 {
+    position: relative;
+    width: 596px;
+    height: 67px;
+    top: 9px;
+    left: 31px;
+  }
+  
+  .login-dan .left-side {
+    position: absolute;
+    width: 83px;
+    height: 32px;
+    top: 20px;
+    left: 0;
+  }
+  
+  .login-dan .statusbar-time {
+    position: relative;
+    height: 32px;
+    border-radius: 36.67px;
+  }
+  
+  .login-dan .time {
+    position: absolute;
+    width: 83px;
+    top: 2px;
+    left: 0;
+    font-family: "Lato-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 17px;
+    text-align: center;
+    letter-spacing: -0.41px;
+    line-height: 22.0px;
+  }
+  
+  .login-dan .frame-8 {
+    position: absolute;
+    width: 594px;
+    height: 67px;
+    top: 0;
+    left: 2px;
+  }
+  
+  .login-dan .icon-notif {
+    position: absolute;
+    width: 67px;
+    height: 67px;
+    top: 0;
+    left: 0;
+  }
+  
+  .login-dan .text-wrapper-9 {
+    position: absolute;
+    height: 32px;
+    top: 18px;
+    left: 82px;
+    font-family: "Poppins-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 21.4px;
+    letter-spacing: 0;
+    line-height: normal;
+  }

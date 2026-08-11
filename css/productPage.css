@@ -1,0 +1,2226 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  height: 100%;
+}
+
+
+
+.products {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+}
+
+.products .div {
+    background-color: #ffffff;
+    overflow: hidden;
+    width: 1920px;
+    height: 3496px;
+    position: relative;
+}
+
+.products .overlap {
+    position: absolute;
+    width: 1920px;
+    height: 18095px;
+    top: 189px;
+    left: 0;
+}
+
+.products .frame {
+    position: absolute;
+    width: 1440px;
+    height: 18095px;
+    top: 0;
+    left: 151px;
+}
+
+.products .ecommerce-accesories {
+    position: absolute;
+    width: 270px;
+    height: 363px;
+    top: 404px;
+    left: 1355px;
+}
+
+.products .overlap-group {
+    position: relative;
+    height: 363px;
+}
+
+.products .group {
+    position: absolute;
+    width: 270px;
+    height: 363px;
+    top: 0;
+    left: 0;
+}
+
+.products .group-2 {
+    position: relative;
+    width: 272px;
+    height: 363px;
+}
+
+.products .rectangle {
+    position: absolute;
+    width: 270px;
+    height: 280px;
+    top: 0;
+    left: 0;
+    background-color: #f6f7fb;
+}
+
+.products .jonathan-adler-chair {
+    position: absolute;
+    top: 298px;
+    left: 57px;
+    font-family: "Josefin Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .group-3 {
+    position: absolute;
+    width: 42px;
+    height: 10px;
+    top: 324px;
+    left: 114px;
+}
+
+.products .ellipse {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    top: 0;
+    left: 0;
+    background-color: #de9034;
+    border-radius: 5px;
+}
+
+.products .ellipse-2 {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    top: 0;
+    left: 16px;
+    background-color: #ec42a2;
+    border-radius: 5px;
+}
+
+.products .ellipse-3 {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    top: 0;
+    left: 32px;
+    background-color: #8568ff;
+    border-radius: 5px;
+}
+
+.products .group-4 {
+    position: absolute;
+    width: 100px;
+    height: 14px;
+    top: 349px;
+    left: 87px;
+}
+
+.products .text-wrapper {
+    left: 53px;
+    color: var(--accent);
+    text-decoration: line-through;
+    position: absolute;
+    top: 0;
+    font-family: "Josefin Sans-Regular", Helvetica;
+    font-weight: 400;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-2 {
+    left: 0;
+    color: var(--text);
+    position: absolute;
+    top: 0;
+    font-family: var(--caption-font-family);
+    font-weight: var(--caption-font-weight);
+    font-size: var(--caption-font-size);
+    text-align: center;
+    letter-spacing: var(--caption-letter-spacing);
+    line-height: var(--caption-line-height);
+    white-space: nowrap;
+    font-style: var(--caption-font-style);
+}
+
+.products .image {
+    width: 167px;
+    height: 167px;
+    top: 71px;
+    left: 47px;
+    position: absolute;
+    object-fit: cover;
+}
+
+.products .overlap-wrapper {
+    top: 848px;
+    left: 1355px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .jonathan-adler-chair-2 {
+    left: 74px;
+    position: absolute;
+    top: 298px;
+    font-family: "Josefin Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .element {
+    position: absolute;
+    width: 188px;
+    height: 188px;
+    top: 63px;
+    left: 36px;
+    object-fit: cover;
+}
+
+.products .overlap-group-wrapper {
+    top: 848px;
+    left: 1032px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .jonathan-adler-chair-3 {
+    left: 23px;
+    position: absolute;
+    top: 298px;
+    font-family: "Josefin Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .img {
+    position: absolute;
+    width: 176px;
+    height: 176px;
+    top: 62px;
+    left: 42px;
+    mix-blend-mode: darken;
+    object-fit: cover;
+}
+
+.products .div-wrapper {
+    top: 848px;
+    left: 709px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .jonathan-adler-chair-4 {
+    left: 43px;
+    position: absolute;
+    top: 298px;
+    font-family: "Josefin Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .cam {
+    position: absolute;
+    width: 169px;
+    height: 158px;
+    top: 67px;
+    left: 55px;
+    object-fit: cover;
+}
+
+.products .ecommerce-accesories-2 {
+    top: 848px;
+    left: 386px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .jonathan-adler-chair-5 {
+    left: 6px;
+    position: absolute;
+    top: 298px;
+    font-family: "Josefin Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .res {
+    top: 74px;
+    left: 50px;
+    position: absolute;
+    width: 170px;
+    height: 151px;
+    object-fit: cover;
+}
+
+.products .ecommerce-accesories-3 {
+    top: 404px;
+    left: 1032px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .jonathan-adler-chair-6 {
+    left: 44px;
+    position: absolute;
+    top: 298px;
+    font-family: "Josefin Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .purepng {
+    position: absolute;
+    width: 114px;
+    height: 144px;
+    top: 68px;
+    left: 73px;
+    object-fit: cover;
+}
+
+.products .ecommerce-accesories-4 {
+    top: 404px;
+    left: 709px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .jonathan-adler-chair-7 {
+    left: 21px;
+    position: absolute;
+    top: 298px;
+    font-family: "Josefin Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .element-movado {
+    position: absolute;
+    width: 154px;
+    height: 158px;
+    top: 74px;
+    left: 61px;
+    object-fit: cover;
+}
+
+.products .ecommerce-accesories-5 {
+    top: 404px;
+    left: 386px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .jonathan-adler-chair-8 {
+    left: 41px;
+    position: absolute;
+    top: 298px;
+    font-family: "Josefin Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .unnamed {
+    position: absolute;
+    width: 128px;
+    height: 139px;
+    top: 86px;
+    left: 76px;
+    object-fit: cover;
+}
+
+.products .ecommerce-accesories-6 {
+    top: 1292px;
+    left: 363px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .jonathan-adler-chair-9 {
+    left: 66px;
+    position: absolute;
+    top: 298px;
+    font-family: "Josefin Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .image-2 {
+    width: 201px;
+    height: 201px;
+    top: 50px;
+    left: 28px;
+    position: absolute;
+    object-fit: cover;
+}
+
+.products .ecommerce-accesories-7 {
+    top: 1292px;
+    left: 1009px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .jonathan-adler-chair-10 {
+    left: 40px;
+    position: absolute;
+    top: 298px;
+    font-family: "Josefin Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .image-3 {
+    width: 201px;
+    height: 201px;
+    top: 50px;
+    left: 30px;
+    position: absolute;
+    object-fit: cover;
+}
+
+.products .ecommerce-accesories-8 {
+    top: 1292px;
+    left: 1332px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .jonathan-adler-chair-11 {
+    left: 56px;
+    position: absolute;
+    top: 298px;
+    font-family: "Josefin Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .ecommerce-accesories-9 {
+    top: 1736px;
+    left: 1332px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .ecommerce-accesories-10 {
+    top: 2180px;
+    left: 1332px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .ecommerce-accesories-11 {
+    top: 2180px;
+    left: 1009px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .ecommerce-accesories-12 {
+    top: 2180px;
+    left: 686px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .ecommerce-accesories-13 {
+    top: 2180px;
+    left: 363px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .ecommerce-accesories-14 {
+    top: 1736px;
+    left: 1009px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .ecommerce-accesories-15 {
+    top: 1736px;
+    left: 686px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .ecommerce-accesories-16 {
+    top: 1736px;
+    left: 363px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .ecommerce-accesories-17 {
+    top: 3246px;
+    left: 1226px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .element-2 {
+    position: absolute;
+    width: 188px;
+    height: 188px;
+    top: -543px;
+    left: -6528px;
+    object-fit: cover;
+}
+
+.products .ecommerce-accesories-18 {
+    top: 3246px;
+    left: 580px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .cam-2 {
+    position: absolute;
+    width: 169px;
+    height: 158px;
+    top: -539px;
+    left: -5863px;
+    object-fit: cover;
+}
+
+.products .ecommerce-accesories-19 {
+    top: 3246px;
+    left: 257px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .res-2 {
+    top: -532px;
+    left: -5545px;
+    position: absolute;
+    width: 170px;
+    height: 151px;
+    object-fit: cover;
+}
+
+.products .ecommerce-accesories-20 {
+    top: 1292px;
+    left: 686px;
+    position: absolute;
+    width: 270px;
+    height: 363px;
+}
+
+.products .overlap-2 {
+    position: relative;
+    width: 280px;
+    height: 363px;
+    left: -6px;
+}
+
+.products .group-5 {
+    position: absolute;
+    width: 280px;
+    height: 363px;
+    top: 0;
+    left: 0;
+}
+
+.products .overlap-group-2 {
+    position: relative;
+    width: 282px;
+    height: 363px;
+}
+
+.products .group-6 {
+    position: absolute;
+    width: 282px;
+    height: 363px;
+    top: 0;
+    left: 0;
+}
+
+.products .rectangle-2 {
+    position: absolute;
+    width: 270px;
+    height: 280px;
+    top: 0;
+    left: 6px;
+    background-color: #ebf4f3;
+}
+
+.products .jonathan-adler-chair-12 {
+    left: 0;
+    position: absolute;
+    top: 298px;
+    font-family: "Josefin Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .group-7 {
+    position: absolute;
+    width: 42px;
+    height: 10px;
+    top: 324px;
+    left: 120px;
+}
+
+.products .group-8 {
+    position: absolute;
+    width: 100px;
+    height: 14px;
+    top: 349px;
+    left: 93px;
+}
+
+.products .group-9 {
+    position: absolute;
+    width: 30px;
+    height: 82px;
+    top: 174px;
+    left: 17px;
+}
+
+.products .uil-heart-alt {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    top: 66px;
+    left: 7px;
+}
+
+.products .uil-search-plus {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    top: 40px;
+    left: 7px;
+}
+
+.products .fluent-cart-wrapper {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: 0;
+    left: 0;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.products .fluent-cart {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    top: 7px;
+    left: 7px;
+}
+
+.products .image-4 {
+    width: 169px;
+    height: 169px;
+    top: 71px;
+    left: 52px;
+    position: absolute;
+    object-fit: cover;
+}
+
+.products .navbar-wrapper {
+    position: absolute;
+    width: 1919px;
+    height: 286px;
+    top: -66px;
+    left: -150px;
+    background-image: url(./img/rectangle-115.svg);
+    background-size: 100% 100%;
+}
+
+.products .navbar {
+    position: relative;
+    width: 326px;
+    height: 64px;
+    top: 111px;
+    left: 286px;
+}
+
+.products .text-wrapper-3 {
+    left: 49px;
+    color: #000000;
+    position: absolute;
+    top: 45px;
+    font-family: "Lato-Medium", Helvetica;
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-4 {
+    left: 102px;
+    color: var(--pink);
+    position: absolute;
+    top: 45px;
+    font-family: "Lato-Medium", Helvetica;
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-5 {
+    left: 1px;
+    position: absolute;
+    top: 45px;
+    font-family: "Lato-Medium", Helvetica;
+    font-weight: 500;
+    color: #000000;
+    font-size: 16px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-6 {
+    left: 57px;
+    position: absolute;
+    top: 45px;
+    font-family: "Lato-Medium", Helvetica;
+    font-weight: 500;
+    color: #000000;
+    font-size: 16px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-7 {
+    position: absolute;
+    top: 45px;
+    left: 111px;
+    font-family: "Lato-Medium", Helvetica;
+    font-weight: 500;
+    color: var(--pink);
+    font-size: 16px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-8 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-family: "Josefin Sans-BoldRoman", Helvetica;
+    font-weight: 700;
+    color: #101750;
+    font-size: 36px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .page-sort-by-wrapper {
+    position: absolute;
+    width: 1440px;
+    height: 85px;
+    top: 284px;
+    left: 188px;
+    background-color: #ffffff;
+}
+
+.products .page-sort-by {
+    position: relative;
+    width: 1171px;
+    height: 44px;
+    top: 25px;
+    left: 269px;
+}
+
+.products .ecommerce-acceories {
+    position: absolute;
+    top: -1px;
+    left: 0;
+    font-family: "Josefin Sans-BoldRoman", Helvetica;
+    font-weight: 700;
+    color: var(--text);
+    font-size: 22px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .p {
+    position: absolute;
+    top: 29px;
+    left: 0;
+    font-family: "Lato-Regular", Helvetica;
+    font-weight: 400;
+    color: var(--sub-text-color);
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-9 {
+    position: absolute;
+    top: 11px;
+    left: 569px;
+    font-family: "Lato-Regular", Helvetica;
+    font-weight: 400;
+    color: var(--sale-tage-coloe);
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-10 {
+    position: absolute;
+    top: 11px;
+    left: 725px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sale-tage-coloe);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-11 {
+    position: absolute;
+    top: 11px;
+    left: 909px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sale-tage-coloe);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .group-wrapper {
+    position: absolute;
+    width: 96px;
+    height: 28px;
+    top: 10px;
+    left: 789px;
+    border: 1px solid;
+    border-color: #e7e6ef;
+}
+
+.products .group-10 {
+    position: relative;
+    width: 74px;
+    height: 18px;
+    top: 4px;
+    left: 10px;
+}
+
+.products .group-11 {
+    position: relative;
+    width: 76px;
+    height: 18px;
+}
+
+.products .akar-icons-chevron {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    top: 3px;
+    left: 62px;
+}
+
+.products .text-wrapper-12 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-family: "Lato-Regular", Helvetica;
+    font-weight: 400;
+    color: var(--sub-text-color);
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 18px;
+    white-space: nowrap;
+}
+
+.products .clarity-grid-view {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    top: 18px;
+    left: 953px;
+}
+
+.products .fa-solid-list {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    top: 18px;
+    left: 970px;
+}
+
+.products .group-12 {
+    position: absolute;
+    width: 55px;
+    height: 25px;
+    top: 10px;
+    left: 643px;
+    border: 1px solid;
+    border-color: #e7e6ef;
+}
+
+.products .group-13 {
+    position: absolute;
+    width: 162px;
+    height: 30px;
+    top: 9px;
+    left: 1009px;
+    border: 1px solid;
+    border-color: #e7e6ef;
+}
+
+.products .footer {
+    width: 1920px;
+    height: 532px;
+    top: 2775px;
+    position: absolute;
+    left: 0;
+}
+
+.products .footer-2 {
+    width: 1964px;
+    height: 479px;
+    top: 0;
+    position: absolute;
+    left: 0;
+}
+
+.products .overlap-group-3 {
+    position: relative;
+    width: 1920px;
+    height: 479px;
+    background-color: var(--bg-shade);
+}
+
+.products .laptops-computers {
+    position: absolute;
+    top: 158px;
+    left: 780px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-13 {
+    position: absolute;
+    top: 157px;
+    left: 1046px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-14 {
+    position: absolute;
+    top: 159px;
+    left: 1287px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-15 {
+    position: absolute;
+    top: 199px;
+    left: 1287px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-16 {
+    position: absolute;
+    top: 239px;
+    left: 1287px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-17 {
+    position: absolute;
+    top: 279px;
+    left: 1287px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-18 {
+    position: absolute;
+    top: 319px;
+    left: 1287px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-19 {
+    position: absolute;
+    top: 359px;
+    left: 1287px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-20 {
+    position: absolute;
+    top: 197px;
+    left: 1046px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-21 {
+    position: absolute;
+    top: 237px;
+    left: 1046px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-22 {
+    position: absolute;
+    top: 277px;
+    left: 1046px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-23 {
+    position: absolute;
+    top: 317px;
+    left: 1046px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .cameras-photography {
+    position: absolute;
+    top: 198px;
+    left: 780px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .smart-phones-tablets {
+    position: absolute;
+    top: 238px;
+    left: 780px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .video-games-consoles {
+    position: absolute;
+    top: 278px;
+    left: 780px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .text-wrapper-24 {
+    position: absolute;
+    top: 318px;
+    left: 780px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .hekto {
+    position: absolute;
+    top: 95px;
+    left: 310px;
+    font-family: "Lato-ExtraBold", Helvetica;
+    font-weight: 800;
+    color: #000000;
+    font-size: 35px;
+    letter-spacing: 0;
+    line-height: 34.6px;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-25 {
+    position: absolute;
+    top: 94px;
+    left: 780px;
+    font-family: var(--list-titles-font-family);
+    font-weight: var(--list-titles-font-weight);
+    color: #000000;
+    font-size: var(--list-titles-font-size);
+    letter-spacing: var(--list-titles-letter-spacing);
+    line-height: var(--list-titles-line-height);
+    white-space: nowrap;
+    font-style: var(--list-titles-font-style);
+}
+
+.products .text-wrapper-26 {
+    position: absolute;
+    top: 94px;
+    left: 1047px;
+    font-family: var(--list-titles-font-family);
+    font-weight: var(--list-titles-font-weight);
+    color: #000000;
+    font-size: var(--list-titles-font-size);
+    letter-spacing: var(--list-titles-letter-spacing);
+    line-height: var(--list-titles-line-height);
+    white-space: nowrap;
+    font-style: var(--list-titles-font-style);
+}
+
+.products .text-wrapper-27 {
+    position: absolute;
+    top: 94px;
+    left: 1287px;
+    font-family: var(--list-titles-font-family);
+    font-weight: var(--list-titles-font-weight);
+    color: #000000;
+    font-size: var(--list-titles-font-size);
+    letter-spacing: var(--list-titles-letter-spacing);
+    line-height: var(--list-titles-line-height);
+    white-space: nowrap;
+    font-style: var(--list-titles-font-style);
+}
+
+.products .overlap-3 {
+    position: absolute;
+    width: 377px;
+    height: 44px;
+    top: 164px;
+    left: 309px;
+    border-radius: 3px;
+}
+
+.products .rectangle-3 {
+    position: absolute;
+    width: 377px;
+    height: 44px;
+    top: 0;
+    left: 0;
+    background-color: var(--white);
+    border-radius: 3px;
+    opacity: 0.45;
+}
+
+.products .text-wrapper-28 {
+    position: absolute;
+    top: 14px;
+    left: 20px;
+    font-family: var(--paragraph-text-font-family);
+    font-weight: var(--paragraph-text-font-weight);
+    color: var(--sub-text-color);
+    font-size: var(--paragraph-text-font-size);
+    letter-spacing: var(--paragraph-text-letter-spacing);
+    line-height: var(--paragraph-text-line-height);
+    white-space: nowrap;
+    font-style: var(--paragraph-text-font-style);
+}
+
+.products .rectangle-4 {
+    position: absolute;
+    width: 135px;
+    height: 39px;
+    top: 3px;
+    left: 240px;
+    background-color: var(--accent);
+    border-radius: 3px;
+}
+
+.products .text-wrapper-29 {
+    position: absolute;
+    top: 14px;
+    left: 279px;
+    font-family: "Roboto-Medium", Helvetica;
+    font-weight: 500;
+    color: var(--bg-shade);
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .group-14 {
+    position: absolute;
+    width: 1920px;
+    height: 53px;
+    top: 479px;
+    left: 0;
+}
+
+.products .group-15 {
+    width: 1922px;
+    height: 53px;
+}
+
+.products .overlap-group-4 {
+    position: relative;
+    width: 1920px;
+    height: 53px;
+    background-color: #e7e4f8;
+}
+
+.products .text-wrapper-30 {
+    position: absolute;
+    top: 17px;
+    left: 377px;
+    font-family: "Lato-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #9da0ae;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.products .frame-2 {
+    position: absolute;
+    width: 260px;
+    height: 849px;
+    top: 338px;
+    left: 151px;
+}
+
+.products .overlap-4 {
+    position: relative;
+    height: 849px;
+}
+
+.products .frame-wrapper {
+    position: absolute;
+    width: 260px;
+    height: 849px;
+    top: 0;
+    left: 0;
+}
+
+.products .frame-3 {
+    height: 849px;
+    overflow: hidden;
+}
+
+.products .frame-4 {
+    position: relative;
+    width: 192px;
+    height: 2146px;
+    left: 48px;
+    background-color: #ffffff;
+}
+
+.products .frame-5 {
+    position: absolute;
+    width: 192px;
+    height: 401px;
+    top: 0;
+    left: 0;
+}
+
+.products .text-wrapper-31 {
+    position: absolute;
+    width: 46px;
+    height: 17px;
+    top: 1px;
+    left: 4px;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.6px;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-32 {
+    position: absolute;
+    width: 84px;
+    height: 17px;
+    top: 33px;
+    left: 4px;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.6px;
+    white-space: nowrap;
+}
+
+.products .tops-t-shirts {
+    position: absolute;
+    width: 108px;
+    height: 17px;
+    top: 64px;
+    left: 4px;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.6px;
+    white-space: nowrap;
+}
+
+.products .hoodies-sweatshirts {
+    position: absolute;
+    width: 161px;
+    height: 17px;
+    top: 96px;
+    left: 4px;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.6px;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-33 {
+    position: absolute;
+    width: 54px;
+    height: 17px;
+    top: 127px;
+    left: 4px;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.6px;
+    white-space: nowrap;
+}
+
+.products .trousers-tights {
+    position: absolute;
+    width: 125px;
+    height: 17px;
+    top: 159px;
+    left: 4px;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.6px;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-34 {
+    position: absolute;
+    width: 46px;
+    height: 17px;
+    top: 191px;
+    left: 4px;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.6px;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-35 {
+    position: absolute;
+    width: 73px;
+    height: 17px;
+    top: 222px;
+    left: 4px;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.6px;
+    white-space: nowrap;
+}
+
+.products .jumpsuits-rompers {
+    position: absolute;
+    width: 157px;
+    height: 17px;
+    top: 254px;
+    left: 4px;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.6px;
+    white-space: nowrap;
+}
+
+.products .skirts-dresses {
+    position: absolute;
+    width: 118px;
+    height: 17px;
+    top: 285px;
+    left: 4px;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.6px;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-36 {
+    position: absolute;
+    width: 44px;
+    height: 17px;
+    top: 317px;
+    left: 4px;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 21.6px;
+    white-space: nowrap;
+}
+
+.products .accessories {
+    position: absolute;
+    width: 102px;
+    height: 39px;
+    top: 349px;
+    left: 4px;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 21.6px;
+}
+
+.products .frame-6 {
+    position: absolute;
+    width: 192px;
+    height: 1705px;
+    top: 441px;
+    left: 0;
+}
+
+.products .frame-7 {
+    position: absolute;
+    width: 192px;
+    height: 163px;
+    top: 0;
+    left: 0;
+    border-top-width: 1px;
+    border-top-style: solid;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-color: #e5e5e5;
+}
+
+.products .frame-8 {
+    position: absolute;
+    width: 188px;
+    height: 48px;
+    top: 1px;
+    left: 0;
+}
+
+.products .text-wrapper-37 {
+    position: absolute;
+    width: 58px;
+    height: 17px;
+    top: 14px;
+    left: 0;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+}
+
+.products .frame-9 {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    top: 17px;
+    left: 172px;
+}
+
+.products .overlap-group-5 {
+    position: relative;
+    width: 13px;
+    height: 8px;
+    top: 3px;
+    left: 1px;
+}
+
+.products .frame-10 {
+    position: absolute;
+    width: 9px;
+    height: 2px;
+    top: 3px;
+    left: -1px;
+    background-color: #000000;
+    border-radius: 1px 0px 0px 1px;
+    transform: rotate(-46.00deg);
+}
+
+.products .frame-11 {
+    position: absolute;
+    width: 9px;
+    height: 2px;
+    top: 3px;
+    left: 4px;
+    background-color: #000000;
+    border-radius: 0px 1px 1px 0px;
+    transform: rotate(46.00deg);
+}
+
+.products .frame-12 {
+    position: absolute;
+    width: 196px;
+    height: 108px;
+    top: 54px;
+    left: -4px;
+}
+
+.products .frame-13 {
+    position: relative;
+    height: 80px;
+    top: 4px;
+}
+
+.products .frame-14 {
+    position: absolute;
+    width: 188px;
+    height: 24px;
+    top: 0;
+    left: 2px;
+}
+
+.products .text-wrapper-38 {
+    position: absolute;
+    width: 31px;
+    height: 17px;
+    top: 2px;
+    left: 26px;
+    font-family: "Helvetica Neue-Regular", Helvetica;
+    font-weight: 400;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+}
+
+.products .rectangle-5 {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 2px;
+    left: 0;
+    border-radius: 4px;
+    border: 1px solid;
+    border-color: #cccccc;
+}
+
+.products .frame-15 {
+    position: absolute;
+    width: 188px;
+    height: 24px;
+    top: 28px;
+    left: 2px;
+}
+
+.products .text-wrapper-39 {
+    position: absolute;
+    width: 55px;
+    height: 17px;
+    top: 2px;
+    left: 26px;
+    font-family: "Helvetica Neue-Regular", Helvetica;
+    font-weight: 400;
+    color: #111111;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+}
+
+.products .frame-16 {
+    position: absolute;
+    width: 188px;
+    height: 24px;
+    top: 56px;
+    left: 2px;
+}
+
+.products .text-wrapper-40 {
+    position: absolute;
+    width: 49px;
+    height: 17px;
+    top: 2px;
+    left: 26px;
+    font-family: "Helvetica Neue-Regular", Helvetica;
+    font-weight: 400;
+    color: #111111;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+}
+
+.products .frame-17 {
+    position: absolute;
+    width: 192px;
+    height: 134px;
+    top: 163px;
+    left: 0;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-color: #e5e5e5;
+}
+
+.products .frame-18 {
+    position: absolute;
+    width: 188px;
+    height: 48px;
+    top: 0;
+    left: 0;
+}
+
+.products .text-wrapper-41 {
+    position: absolute;
+    width: 36px;
+    height: 17px;
+    top: 14px;
+    left: 0;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+}
+
+.products .frame-19 {
+    position: absolute;
+    width: 196px;
+    height: 80px;
+    top: 53px;
+    left: -4px;
+}
+
+.products .frame-20 {
+    position: relative;
+    height: 52px;
+    top: 4px;
+}
+
+.products .text-wrapper-42 {
+    position: absolute;
+    width: 36px;
+    height: 17px;
+    top: 2px;
+    left: 26px;
+    font-family: "Helvetica Neue-Regular", Helvetica;
+    font-weight: 400;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+}
+
+.products .text-wrapper-43 {
+    position: absolute;
+    width: 33px;
+    height: 17px;
+    top: 2px;
+    left: 26px;
+    font-family: "Helvetica Neue-Regular", Helvetica;
+    font-weight: 400;
+    color: #111111;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+}
+
+.products .frame-21 {
+    position: absolute;
+    width: 192px;
+    height: 238px;
+    top: 297px;
+    left: 0;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-color: #e5e5e5;
+}
+
+.products .text-wrapper-44 {
+    position: absolute;
+    width: 106px;
+    height: 17px;
+    top: 14px;
+    left: 0;
+    font-family: "Helvetica Neue-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+}
+
+.products .frame-22 {
+    position: absolute;
+    width: 196px;
+    height: 184px;
+    top: 53px;
+    left: -4px;
+}
+
+.products .frame-23 {
+    position: relative;
+    height: 156px;
+    top: 4px;
+}
+
+.products .text-wrapper-45 {
+    position: absolute;
+    width: 123px;
+    height: 17px;
+    top: 2px;
+    left: 26px;
+    font-family: "Helvetica Neue-Regular", Helvetica;
+    font-weight: 400;
+    color: #111111;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 24px;
+    white-space: nowrap;
+}
+
+.products .frame-24 {
+    position: absolute;
+    width: 188px;
+    height: 48px;
+    top: 28px;
+    left: 2px;
+}
+
+.products .text-wrapper-46 {
+    position: absolute;
+    width: 110px;
+    height: 41px;
+    top: 2px;
+    left: 26px;
+    font-family: "Helvetica Neue-Regular", Helvetica;
+    font-weight: 400;
+    color: #111111;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 24px;
+}
+
+.products .rectangle-wrapper {
+    position: absolute;
+    width: 11px;
+    height: 849px;
+    top: 0;
+    left: 249px;
+}
+
+.products .rectangle-6 {
+    position: relative;
+    width: 7px;
+    height: 329px;
+    top: 2px;
+    left: 2px;
+    background-color: #000000;
+    border-radius: 7px;
+    opacity: 0.5;
+}
+
+.products .overlap-5 {
+    position: absolute;
+    width: 1920px;
+    height: 94px;
+    top: 1px;
+    left: 0;
+}
+
+.products .header {
+    position: absolute;
+    width: 1920px;
+    height: 94px;
+    top: 0;
+    left: 0;
+    background-color: transparent;
+}
+
+.products .overlap-6 {
+    position: relative;
+    width: 1920px;
+    height: 152px;
+    background-color: #e0d3f5;
+}
+
+.products .container-search {
+    display: flex;
+    width: 760px;
+    height: 48px;
+    align-items: center;
+    gap: 16px;
+    padding: 8px 12px 8px 8px;
+    position: absolute;
+    top: 24px;
+    left: 524px;
+    background-color: var(--main-white);
+    border-radius: 50px;
+}
+
+.products .all-categories {
+    display: flex;
+    width: 154px;
+    height: 32px;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 24px;
+    position: relative;
+    background-color: var(--base-gray-background);
+    border-radius: 50px;
+}
+
+.products .text-wrapper-47 {
+    position: relative;
+    flex: 1;
+    align-self: stretch;
+    margin-top: -1.00px;
+    font-family: var(--body-texts-text-1-font-family);
+    font-weight: var(--body-texts-text-1-font-weight);
+    color: var(--color-text-text);
+    font-size: var(--body-texts-text-1-font-size);
+    letter-spacing: var(--body-texts-text-1-letter-spacing);
+    line-height: var(--body-texts-text-1-line-height);
+    white-space: nowrap;
+    font-style: var(--body-texts-text-1-font-style);
+}
+
+.products .expand-down-light {
+    position: relative;
+    width: 16px;
+    height: 16px;
+}
+
+.topnav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f8f8f8;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+}
+
+.search-container input[type="text"] {
+    font-size: 17px;
+    border: 1px solid #ccc;
+    border-radius: 50px 0 0 50px; /* More curved appearance */
+    outline: none;
+    width: 300px; /* Make the input longer */
+}
+
+.search-container button {
+    padding: 10px;
+    background: #ddd;
+    font-size: 17px;
+    border: 1px solid #ccc;
+    border-left: none;
+    border-radius: 0 50px 50px 0; /* More curved appearance */
+    cursor: pointer;
+}
+
+.search-container button:hover {
+    background: #ccc;
+}
+
+.search-container button i {
+    font-size: 17px;
+}
+.products .img-2 {
+    position: relative;
+    width: 24px;
+    height: 24px;
+}
+
+.products .help {
+    display: flex;
+    width: 88px;
+    height: 48px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 30px;
+    position: absolute;
+    top: 24px;
+    left: 1308px;
+    background-color: #ff2d55;
+    border-radius: 50px;
+}
+
+.products .text-wrapper-49 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.00px;
+    font-family: var(--body-texts-text-2-font-family);
+    font-weight: var(--body-texts-text-2-font-weight);
+    color: var(--main-white);
+    font-size: var(--body-texts-text-2-font-size);
+    letter-spacing: var(--body-texts-text-2-letter-spacing);
+    line-height: var(--body-texts-text-2-line-height);
+    white-space: nowrap;
+    font-style: var(--body-texts-text-2-font-style);
+}
+
+.products .header-menu {
+    display: flex;
+    width: 1320px;
+    align-items: center;
+    gap: 24px;
+    padding: 4px 0px;
+    position: absolute;
+    top: 96px;
+    left: 300px;
+}
+
+.products .navbar-2 {
+    display: flex;
+    width: 1320px;
+    align-items: center;
+    gap: 48px;
+    position: relative;
+}
+
+.products .text-wrapper-50 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.00px;
+    font-family: var(--body-texts-text-6-font-family);
+    font-weight: var(--body-texts-text-6-font-weight);
+    color: #000000;
+    font-size: var(--body-texts-text-6-font-size);
+    letter-spacing: var(--body-texts-text-6-letter-spacing);
+    line-height: var(--body-texts-text-6-line-height);
+    white-space: nowrap;
+    font-style: var(--body-texts-text-6-font-style);
+}
+
+.products .text-wrapper-51 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.00px;
+    font-family: var(--body-texts-text-6-font-family);
+    font-weight: var(--body-texts-text-6-font-weight);
+    color: var(--color-text-text);
+    font-size: var(--body-texts-text-6-font-size);
+    letter-spacing: var(--body-texts-text-6-letter-spacing);
+    line-height: var(--body-texts-text-6-line-height);
+    white-space: nowrap;
+    font-style: var(--body-texts-text-6-font-style);
+}
+
+.products .text-wrapper-52 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.00px;
+    font-family: var(--body-texts-text-6-font-family);
+    font-weight: var(--body-texts-text-6-font-weight);
+    color: #ff2d55;
+    font-size: var(--body-texts-text-6-font-size);
+    letter-spacing: var(--body-texts-text-6-letter-spacing);
+    line-height: var(--body-texts-text-6-line-height);
+    white-space: nowrap;
+    font-style: var(--body-texts-text-6-font-style);
+}
+
+.products .shop-account {
+    display: inline-flex;
+    align-items: center;
+    gap: 24px;
+    position: absolute;
+    top: 36px;
+    left: 1415px;
+}
+
+.products .account {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.products .ellipse-4 {
+    position: absolute;
+    width: 17px;
+    height: 6px;
+    top: 15px;
+    left: 3px;
+}
+
+.products .ellipse-5 {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    top: 3px;
+    left: 7px;
+    border-radius: 5px;
+    border: 2px solid;
+    border-color: var(--main-medium);
+}
+
+.products .shopping {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+.products .hover {
+    position: absolute;
+    width: 42px;
+    height: 4px;
+    top: 136px;
+    left: 818px;
+    background-color: #ff2d55;
+    border-radius: 50px;
+}
+
+.products .text-wrapper-53 {
+    position: absolute;
+    top: 25px;
+    left: 300px;
+    font-family: "Lato-ExtraBold", Helvetica;
+    font-weight: 800;
+    color: #000000;
+    font-size: 35px;
+    letter-spacing: 0;
+    line-height: 34.6px;
+    white-space: nowrap;
+}

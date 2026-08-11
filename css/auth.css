@@ -1,0 +1,234 @@
+/* ****************************************
+ * Auth Page
+ * Author: Shola Adewale
+ **************************************** */
+
+/* Global reset and box-sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Container fluid to span full width */
+.full-height {
+  min-height: 100vh;
+}
+
+/* Left column styling */
+.left-col {
+  background-image: url('/images/login_bg.png');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  text-align: center;
+  color: #333;
+}
+
+.back-button {
+  display: inline-block;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #007BFF;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-button::before {
+  content: '\25C0';
+  margin-right: 8px;
+  font-size: 1.2rem;
+}
+
+.left-col h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.left-col p {
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+.left-col img {
+  max-width: 500px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/* Right column styling */
+.right-col h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #ccc;
+}
+
+.divider span {
+  margin: 0 10px;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #5959D9;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 0.85rem;
+}
+
+.form-actions a {
+  font-size: 0.85rem;
+  color: #333333;
+  text-decoration: underline;
+}
+
+.form-actions a:hover {
+  color: #5959D9;
+}
+
+.form-actions input[type='checkbox'] {
+  margin-right: 5px;
+  font-size: 0.85rem;
+}
+
+.login-btn {
+  margin-top: 20px;
+}
+
+.signup-link {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 1rem;
+}
+
+.signup-link a:hover {
+  background: #5959D9;
+  color: #fff;
+}
+
+.btn-pill {
+  border-radius: 50px;
+  border: 1px solid #111111;
+  background-color: transparent;
+  color: #333333;
+  font-weight: normal;
+  padding: 12px 30px;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-pill-filled {
+  background-color: #5959D9;
+  color: #fff;
+  border: 1px solid #5959D9;
+}
+
+.btn-pill-filled:hover {
+  background-color: #E9476C !important;
+  border: 1px solid #E9476C !important;
+}
+
+.btn-pill:hover {
+  background-color: #5959D9;
+  color: #fff;
+}
+
+.back-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  background-color: #fff;
+  color: #000;
+  font-size: 1.3rem;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.back-circle:hover {
+  background-color: #5959D9;
+  text-decoration: none;
+  color: #fff;
+  border: 1px solid #5959D9;
+}
+
+#passwordStrengthText {
+  font-size: 0.8rem;
+  margin-top: 5px;
+  color: red;
+}
+
+/* CAPTCHA elements styling */
+.captcha-box {
+  margin-top: 20px;
+}
+
+.captcha-box img {
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+
+.captcha-box .reload-btn {
+  cursor: pointer;
+  color: #007bff;
+  font-size: 0.65rem;
+}
+
+/* Media Queries */
+@media (max-width: 576px) {
+  .left-col h1 {
+    font-size: 2rem;
+  }
+
+  .left-col img {
+    max-width: 300px;
+  }
+}
+
+

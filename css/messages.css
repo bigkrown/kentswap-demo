@@ -1,0 +1,764 @@
+/* 
+   Main card container - This is the outermost container for the entire chat interface
+   Defines the overall dimensions and appearance of the chat component
+*/
+.card {
+    background-color: #F7F8F9;
+    border-radius: 20px;
+    box-shadow: var(--shadows-gray-blue-3-60b);
+    height: 700px; /* Increased height for more message visibility */
+    position: relative;
+    width: 800px; /* Increased width for better reading experience */
+    display: flex;
+}
+
+/* 
+   Left sidebar header - Contains the contacts/conversation list
+   This is the left panel where all your chat contacts are displayed
+*/
+.sidebar-header {
+    background-color: #ffffff;
+    box-shadow: var(--shadows-gray-blue-3-60b);
+    height: 700px; /* Matches the increased card height */
+    position: relative;
+    width: 300px;
+    box-shadow: 0 0 0 1px #fafafa;
+    border-top-left-radius: 20px; /* Rounded corners on left side only */
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+/* 
+   Main chat container - Right side area containing the messages
+   This is where the actual conversation happens
+*/
+.chat-container {
+    background-color: #F7F8F9;
+    border-radius: 20px;
+    height: 700px; /* Matches the increased card height */
+    width: 700px; /* Increased to accommodate the wider card */
+    position: absolute;
+    top: 0;
+    left: 300px;
+    box-shadow: var(--shadows-gray-blue-3-60b);
+    border-top-left-radius: 0px; /* Flat against the sidebar */
+    border-bottom-left-radius: 0px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 
+   Chat header - The top bar of the chat showing the current contact name
+   Provides context about who you're chatting with
+*/
+.chat-header {
+    display: flex;
+    justify-content: center; /* Centers the contact name */
+    align-items: center;
+    padding: 10px;
+    background-color: #F7F8F9;
+    border-bottom: 0px solid #ccc;
+    text-align: center;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    gap: 10px;
+    position: relative;
+}
+
+/* 
+   Chat header title - The name of the contact you're chatting with
+*/
+.chat-header h5 {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* 
+   Message display area - Contains all the conversation bubbles
+   This is the scrollable area where all messages appear
+*/
+.chat-messages {
+    flex: 1; /* Takes up all available space */
+    padding: 15px;
+    overflow-y: auto; /* Enables scrolling for long conversations */
+    background-color: #f7f8f9;
+}
+
+/* 
+   Base message container - Common styling for all message bubbles
+   Basic layout for both sent and received messages
+*/
+.message {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+/* 
+   Current user message alignment - Positions your messages to the right
+   Makes your messages appear on the right side of the chat
+*/
+.message.current-user {
+    justify-content: flex-end;
+}
+
+/* Message attachment styling */
+.message-attachment {
+    max-width: 250px;
+    margin: 5px 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Image in message styling */
+.message-image {
+    width: 100%;
+    max-height: 200px;
+    max-width: 250px;
+    object-fit: contain;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.message-image:hover {
+    transform: scale(1.03);
+}
+
+/* Image preview when uploading */
+.image-preview-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+}
+
+.image-preview-wrapper {
+    position: relative;
+    max-width: 250px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.image-preview {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    opacity: 0.8;
+}
+
+.upload-indicator {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0,0,0,0.7);
+    color: white;
+    padding: 5px;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* Fullscreen image modal */
+.image-modal {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.9);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-modal-content {
+    position: relative;
+    max-width: 90%;
+    max-height: 90%;
+}
+
+.image-modal-content img {
+    max-width: 100%;
+    max-height: 90vh;
+    object-fit: contain;
+}
+
+.close-modal {
+    position: absolute;
+    top: -30px;
+    right: 0;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.upload-button.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* 
+   Message bubble - The container for the actual message text
+   Styles the appearance of the message text bubble
+*/
+.message-content {
+    max-width: 70%; /* Prevents messages from getting too wide */
+    padding: 10px 15px;
+    border-radius: 15px;
+    position: relative;
+}
+
+/* 
+   Message input field - The text box where you type messages
+   Styles the appearance of the message input area
+*/
+#message-input {
+    flex: 1;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    background: #f7f8f9;
+    outline: none;
+}
+
+/* 
+   Other user's message bubble - Styling for received messages
+   Gives received messages a distinct appearance
+*/
+.message:not(.current-user) .message-content {
+    background-color: white;
+    border-top-left-radius: 5px;
+}
+
+/* 
+   Current user message bubble - Styling for messages you send
+   Gives your sent messages a distinct appearance and color
+*/
+.message.current-user .message-content {
+    background-color: #007bff; /* Blue color for your messages */
+    color: white;
+    border-radius: 10px 10px 0 10px; /* Speech bubble shape */
+    padding: 10px;
+    max-width: 70%;
+}
+
+/* 
+   Timestamp for your messages - Makes the time visible on blue background
+   Ensures timestamps are readable against the blue background
+*/
+.message.current-user .message-time,
+.current-user .message-time,
+.message-content .message-time {
+    color: rgba(255, 255, 255, 0.9); /* White with slight transparency */
+    font-size: 11px;
+    opacity: 0.9; /* Good visibility */
+    display: block;
+    text-align: right;
+    margin-top: 5px;
+}
+
+/* 
+   Other users' message styling - Appearance of received messages
+   Gives received messages a distinct gray appearance
+*/
+.message .message-content {
+    background-color: #f1f1f1; /* Light grey background */
+    color: #333; /* Dark text */
+    border-radius: 10px 10px 10px 0; /* Speech bubble shape */
+    padding: 10px;
+    max-width: 70%;
+}
+
+/* 
+   Username in messages - Shows who sent the message
+   Styles the name that appears above received messages
+*/
+.message-content .user-name {
+    font-weight: bold;
+    display: block;
+}
+
+/* 
+   Message text - The actual content of messages
+   Styles the appearance of the message text itself
+*/
+.message-content .message-text {
+    display: block;
+    margin-top: 5px;
+}
+
+/* 
+   Text wrapping - Ensures long messages don't overflow
+   Makes sure long messages wrap properly within the bubble
+*/
+.message-text {
+    display: block;
+    word-wrap: break-word;
+}
+
+/* 
+   Input area - The bottom bar containing the message input
+   Styles the container for the message input field
+*/
+.chat-input {
+    display: flex;
+    padding: 15px;
+    background: white;
+    border-top: 1px solid #eee;
+}
+
+/* 
+   Chat input field - Styling for the message text input
+   Styles the appearance of the text input box
+*/
+.chat-input input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+/* 
+   Send button - The button to submit messages
+   Styles the appearance of the send button
+*/
+.chat-input button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* 
+   Send button hover - Visual feedback when hovering send button
+   Changes the button appearance when you hover over it
+*/
+.chat-input button:hover {
+    background-color: #0056b3;
+}
+
+/* 
+   Profile picture container - Holds user avatars in messages
+   Styles the container for profile pictures in the chat
+*/
+.message .profile-picture-container {
+    position: relative;
+    margin-right: 10px;
+}
+
+/* 
+   Profile picture - The actual user avatar image
+   Styles the appearance of profile pictures in messages
+*/
+.message .profile-picture {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* Circular avatar */
+}
+
+/* 
+   User status indicator - Shows online/offline status
+   Positions the status indicator dot on profile pictures
+*/
+.message .user-status {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+}
+
+/* 
+   Online status indicator - Green dot for online users
+   Shows when a user is currently online
+*/
+.message .user-status.online {
+    background-color: #28a745;
+}
+
+/* 
+   Offline status indicator - Gray dot for offline users
+   Shows when a user is currently offline
+*/
+.message .user-status.offline {
+    background-color: #6c757d;
+}
+
+/* 
+   Search bar container - Holds the contact search field
+   Styles the search input in the contacts list
+*/
+.chat-search-container {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: var(--shadows-gray-blue-3-60b);
+    margin-bottom: 20px;
+}
+
+/* 
+   Search input field - The text field for searching contacts
+   Styles the appearance of the search input box
+*/
+.chat-search-input {
+    flex: 1;
+    border: none;
+    border-radius: 20px 0 0 20px;
+    padding: 20px;
+    font-size: 16px;
+    outline: none;
+    background-color: #ffffff;
+}
+
+/* 
+   Search button - The button to submit searches
+   Styles the appearance of the search button
+*/
+.chat-search-button {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+    padding: 20px;
+}
+
+/* 
+   Search icon - The magnifying glass icon
+   Styles the appearance of the search icon
+*/
+.chat-search-button i {
+    font-size: 16px;
+    color: #333;
+}
+
+/* 
+   Profile picture container - Generic container for avatars
+   Styles avatar containers throughout the interface
+*/
+.profile-picture-container {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    flex-shrink: 0; /* Prevents shrinking in flex layouts */
+}
+
+/* 
+   Profile picture - Generic styling for all avatars
+   Defines how profile pictures appear throughout the interface
+*/
+.profile-picture {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures proper image sizing */
+    border-radius: 50%;
+}
+
+/* 
+   User status indicator - General styling for status dots
+   Styles the appearance of online/offline indicators
+*/
+.user-status {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    background-color: #f44336;
+    z-index: 1;
+}
+
+/* 
+   Online status indicator - Alternative styling
+   Provides a different style for online status indicators
+*/
+.user-status-online {
+    position: relative;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    background-color: #4caf50;
+    z-index: 1;
+    left: 5px;
+    height: 14px;
+    width: 14px;
+}
+
+/* 
+   Chat-specific online status - For use in the chat interface
+   Specialized styling for status indicators in the chat
+*/
+.user-status-online.chat {
+    background-color: #4caf50;
+}
+
+/* 
+   Online status color - Green for online users
+   Sets the color for online status indicators
+*/
+.user-status.online {
+    background-color: #4caf50;
+}
+
+/* 
+   Offline status color - Gray for offline users
+   Sets the color for offline status indicators
+*/
+.user-status.offline {
+    background-color: #C3CAD9;
+}
+
+/* 
+   User list container - Holds the list of contacts
+   Styles the scrollable container for contacts
+*/
+#user-list {
+    max-height: 700px; /* Increased to match larger card */
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* 
+   User list items container - Groups contact list items
+   Provides padding for the contact list
+*/
+.user-list-items {
+    padding: 5px;
+}
+
+/* 
+   Individual user item - Each contact in the list
+   Styles the appearance of each contact entry
+*/
+.user-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    margin: 2px 5px;
+    border-radius: 8px;
+    background-color: #fff;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* 
+   User item hover - Visual feedback on hover
+   Changes appearance when hovering over a contact
+*/
+.user-item:hover {
+    background-color: #f0f4ff;
+    transform: translateY(-1px);
+}
+
+/* 
+   Active user item - Currently selected contact
+   Highlights the contact you're currently chatting with
+*/
+.user-item.active {
+    background-color: #e1e8ff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* 
+   User avatar - Contact profile pictures in the list
+   Styles the appearance of avatars in the contact list
+*/
+.user-item img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+    border: 2px solid #f0f0f0;
+}
+
+/* 
+   User info text - Contact name styling
+   Styles the text for contact names
+*/
+.user-info h5 {
+    font-size: 13px;
+    margin: 0;
+    font-weight: 600;
+    color: #333;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 
+   User status text - Last message preview
+   Styles the preview of the last message in conversations
+*/
+.user-info p {
+    font-size: 11px;
+    margin: 2px 0 0;
+    color: #777;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 
+   User name - Name styling in messages
+   Styles user names when displayed in messages
+*/
+.user-name {
+    font-size: 16px;
+    color: #333;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+/* 
+   Status text - Online/offline status text
+   Styles text indicating a user's online status
+*/
+.status-text {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 0;
+}
+
+/* 
+   Online status text color - For online users
+   Colors the text for online status indicators
+*/
+.status-text.online {
+    color: #ADB8CC;
+}
+
+/* 
+   Offline status text color - For offline users
+   Colors the text for offline status indicators
+*/
+.status-text.offline {
+    color: #ADB8CC;
+}
+
+/* 
+   User info container - Holds contact text info
+   Styles the container for contact name and status
+*/
+.user-info {
+    flex: 1;
+    min-width: 0; /* Enables text truncation */
+}
+
+/* 
+   Message time - Timestamp in contact list
+   Styles timestamp appearance in the contact list
+*/
+.user-time {
+    font-size: 12px;
+    color: #777;
+    text-align: right;
+}
+
+/* 
+   Chat input area - Message composition area
+   Styles the container for the message input field
+*/
+.chat-input {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 15px;
+    margin: 10px;
+    position: sticky;
+    bottom: 0;
+}
+
+/* 
+   Input field - Text input for messages
+   Styles the appearance of the message input box
+*/
+.chat-input input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    padding: 8px;
+    color: #333;
+}
+
+/* 
+   Image selector - Button to attach images
+   Styles the appearance of the image attachment button
+*/
+.image-selector {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* 
+   Send button - Button to send messages
+   Styles the appearance of the send button
+*/
+.send-btn {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* 
+   Line separator - Horizontal divider
+   Styles horizontal lines used to separate sections
+*/
+.line-separator {
+    border: 0;
+    height: 2px;
+    background: #ccc;
+    margin: 0;
+}
+
+/* 
+   Alternative line separator - Different style
+   Provides an alternative style for separators
+*/
+.line-separator2 {
+    background: #F7F8F9;
+    border: 0;
+    height: 2px;
+    margin: 0;
+}
+
+/* 
+   Online status indicator - Standalone indicator
+   Styles a standalone online status indicator
+*/
+.user-status-online {
+    width: 10px;
+    height: 10px;
+    border: 2px solid #fff;
+    background: #4caf50;
+    border-radius: 50%;
+    margin-left: auto;
+}
+
+/* 
+   Active user display - Shows current contact
+   Styles the display of the currently active contact
+*/
+#active-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

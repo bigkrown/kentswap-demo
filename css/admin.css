@@ -1,0 +1,435 @@
+/* ============================================================
+   KentSwap Admin Panel — admin.css
+   ============================================================ */
+
+:root {
+  --sidebar-bg: #1e293b;
+  --sidebar-text: #cbd5e1;
+  --sidebar-active: #ee7b3d;
+  --sidebar-width: 250px;
+  --topbar-height: 64px;
+  --brand-orange: #ee7b3d;
+  --brand-purple: #6a5acd;
+}
+
+/* ── Reset / Base ─────────────────────────────────────────── */
+body.admin-body {
+  background: #f1f5f9;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Sidebar ──────────────────────────────────────────────── */
+.admin-sidebar {
+  width: var(--sidebar-width);
+  background: var(--sidebar-bg);
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  overflow-y: auto;
+  z-index: 1040;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-sidebar::-webkit-scrollbar {
+  width: 4px;
+}
+.admin-sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.15);
+  border-radius: 2px;
+}
+
+/* Brand / Logo area */
+.admin-sidebar .sidebar-brand {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  flex-shrink: 0;
+}
+.admin-sidebar .sidebar-brand img {
+  max-height: 36px;
+  filter: brightness(0) invert(1);
+}
+.admin-sidebar .sidebar-brand .brand-text {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+/* Section label */
+.admin-sidebar .nav-section-label {
+  padding: 1.25rem 1.5rem 0.4rem;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #475569;
+  font-weight: 600;
+}
+
+/* Nav links */
+.admin-sidebar .nav-link {
+  color: var(--sidebar-text);
+  padding: 0.65rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-left: 3px solid transparent;
+  transition: all 0.15s ease;
+  font-size: 0.875rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.admin-sidebar .nav-link i {
+  font-size: 1rem;
+  width: 1.25rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+.admin-sidebar .nav-link:hover {
+  color: #fff;
+  background: rgba(255,255,255,0.07);
+  border-left-color: rgba(238,123,61,0.5);
+}
+.admin-sidebar .nav-link.active {
+  color: #fff;
+  background: rgba(238,123,61,0.15);
+  border-left-color: var(--sidebar-active);
+}
+.admin-sidebar .nav-link.active i {
+  color: var(--sidebar-active);
+}
+
+/* Sidebar footer / profile */
+.sidebar-footer {
+  margin-top: auto;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  flex-shrink: 0;
+}
+.sidebar-footer .admin-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.2);
+}
+.sidebar-footer .admin-name {
+  color: #e2e8f0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.sidebar-footer .admin-role {
+  color: #64748b;
+  font-size: 0.7rem;
+}
+.sidebar-footer .logout-link {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+.sidebar-footer .logout-link:hover {
+  color: #f87171;
+}
+
+/* ── Main content wrapper ─────────────────────────────────── */
+.admin-main {
+  margin-left: var(--sidebar-width);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Top bar ──────────────────────────────────────────────── */
+.admin-topbar {
+  background: #fff;
+  height: var(--topbar-height);
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.admin-topbar .topbar-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  color: #64748b;
+  cursor: pointer;
+  padding: 0.25rem;
+  line-height: 1;
+}
+
+.admin-topbar .topbar-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+  flex: 1;
+}
+
+.topbar-breadcrumb {
+  font-size: 0.78rem;
+}
+.topbar-breadcrumb .breadcrumb {
+  margin: 0;
+  background: none;
+  padding: 0;
+}
+.topbar-breadcrumb .breadcrumb-item,
+.topbar-breadcrumb .breadcrumb-item a {
+  color: #94a3b8;
+  text-decoration: none;
+}
+.topbar-breadcrumb .breadcrumb-item.active {
+  color: #475569;
+}
+
+.topbar-user .topbar-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e2e8f0;
+}
+.topbar-user .topbar-name {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.2;
+}
+.topbar-user .topbar-label {
+  font-size: 0.68rem;
+  color: #94a3b8;
+}
+
+/* ── Page content ─────────────────────────────────────────── */
+.admin-content {
+  padding: 1.75rem 1.5rem;
+  flex: 1;
+}
+
+/* ── Stat cards ───────────────────────────────────────────── */
+.stat-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  border: 1px solid #e2e8f0;
+  transition: box-shadow 0.2s;
+}
+.stat-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.09);
+}
+.stat-card .stat-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+.stat-card .stat-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #1e293b;
+}
+.stat-card .stat-label {
+  font-size: 0.75rem;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 0.25rem;
+}
+.stat-card .stat-change {
+  font-size: 0.72rem;
+  margin-top: 0.2rem;
+}
+
+/* Colour variants */
+.stat-icon-blue   { background: #eff6ff; color: #2563eb; }
+.stat-icon-green  { background: #f0fdf4; color: #16a34a; }
+.stat-icon-orange { background: #fff7ed; color: #ea580c; }
+.stat-icon-purple { background: #f5f3ff; color: #7c3aed; }
+
+/* ── Admin card overrides ─────────────────────────────────── */
+.admin-card {
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+.admin-card .card-header {
+  background: #fff;
+  border-bottom: 1px solid #e2e8f0;
+  border-radius: 10px 10px 0 0 !important;
+  padding: 1rem 1.25rem;
+}
+.admin-card .card-header .card-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+.admin-card .card-body {
+  padding: 1.25rem;
+}
+
+/* ── Tables ───────────────────────────────────────────────── */
+.admin-table thead {
+  background: #f8fafc;
+}
+.admin-table thead th {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+  font-weight: 600;
+  border-bottom: 2px solid #e2e8f0;
+  padding: 0.75rem 1rem;
+  white-space: nowrap;
+}
+.admin-table tbody td {
+  padding: 0.75rem 1rem;
+  vertical-align: middle;
+  font-size: 0.875rem;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+}
+.admin-table tbody tr:last-child td {
+  border-bottom: none;
+}
+.admin-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* ── Status badges ────────────────────────────────────────── */
+.badge-status-active  { background: #dcfce7; color: #166534; font-weight: 600; }
+.badge-status-inactive { background: #f1f5f9; color: #475569; font-weight: 600; }
+.badge-status-pending { background: #fef3c7; color: #92400e; font-weight: 600; }
+.badge-status-banned  { background: #fee2e2; color: #991b1b; font-weight: 600; }
+.badge-status-completed { background: #dcfce7; color: #166534; font-weight: 600; }
+
+/* ── Quick action buttons ─────────────────────────────────── */
+.quick-action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #475569;
+  transition: all 0.15s;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.quick-action-btn i {
+  font-size: 1.5rem;
+}
+.quick-action-btn:hover {
+  border-color: var(--brand-orange);
+  color: var(--brand-orange);
+  box-shadow: 0 4px 12px rgba(238,123,61,0.12);
+  transform: translateY(-2px);
+}
+
+/* ── Admin footer ─────────────────────────────────────────── */
+.admin-footer {
+  background: #fff;
+  border-top: 1px solid #e2e8f0;
+  padding: 0.9rem 1.5rem;
+  font-size: 0.78rem;
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+
+/* ── Sidebar overlay (mobile) ─────────────────────────────── */
+.sidebar-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 1039;
+}
+.sidebar-overlay.show {
+  display: block;
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 991px) {
+  .admin-sidebar {
+    transform: translateX(-100%);
+  }
+  .admin-sidebar.show {
+    transform: translateX(0);
+  }
+  .admin-main {
+    margin-left: 0;
+  }
+  .admin-topbar .topbar-toggle {
+    display: block;
+  }
+  .admin-content {
+    padding: 1.25rem 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .stat-card .stat-value {
+    font-size: 1.3rem;
+  }
+  .topbar-breadcrumb {
+    display: none;
+  }
+}
+
+/* ── DataTables overrides ─────────────────────────────────── */
+.dataTables_wrapper .dataTables_length select,
+.dataTables_wrapper .dataTables_filter input {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.8rem;
+  color: #334155;
+}
+.dataTables_wrapper .dataTables_filter input:focus {
+  outline: none;
+  border-color: var(--brand-orange);
+  box-shadow: 0 0 0 3px rgba(238,123,61,0.1);
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+  background: var(--brand-orange) !important;
+  border-color: var(--brand-orange) !important;
+  color: #fff !important;
+  border-radius: 5px;
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+  background: #f1f5f9 !important;
+  border-color: #e2e8f0 !important;
+  color: #334155 !important;
+  border-radius: 5px;
+}
+.dataTables_wrapper .dataTables_info {
+  font-size: 0.78rem;
+  color: #94a3b8;
+}

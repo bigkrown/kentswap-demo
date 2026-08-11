@@ -1,0 +1,402 @@
+.login-shola {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .login-shola .overlap-group-wrapper {
+    background-color: #ffffff;
+    width: 1440px;
+    height: 1024px;
+  }
+  
+  .login-shola .overlap-group {
+    position: relative;
+    height: 1024px;
+  }
+  
+  .login-shola .image {
+    position: absolute;
+    width: 720px;
+    height: 1024px;
+    top: 0;
+    left: 0;
+  }
+  
+  .login-shola .create-an-account {
+    position: absolute;
+    width: 720px;
+    height: 1024px;
+    top: 0;
+    left: 720px;
+  }
+  
+  .login-shola .logo {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    top: 24px;
+    left: 656px;
+    background-color: #c4c4c4;
+    border-radius: 20px;
+  }
+  
+  .login-shola .frame {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 34px;
+    position: absolute;
+    top: 91px;
+    left: 70px;
+  }
+  
+  .login-shola .text-wrapper {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.00px;
+    font-family: "Poppins-Bold", Helvetica;
+    font-weight: 700;
+    color: #333333;
+    font-size: 32px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login-shola .div {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .login-shola .frame-2 {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .login-shola .social-media-signup {
+    position: relative;
+    width: 568px;
+    height: 64px;
+    background-color: #ffffff;
+    border-radius: 40px;
+    overflow: hidden;
+    border: 1px solid;
+    border-color: #333333;
+  }
+  
+  .login-shola .continue-with-apple-wrapper {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    position: relative;
+    top: 15px;
+    left: 148px;
+  }
+  
+  .login-shola .continue-with-apple {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.00px;
+    font-family: "Poppins-Regular", Helvetica;
+    font-weight: 400;
+    color: #333333;
+    font-size: 22px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login-shola .divider {
+    width: 568px;
+    gap: 23px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .login-shola .divider-2 {
+    position: relative;
+    flex: 1;
+    flex-grow: 1;
+    height: 2px;
+    background-color: #66666640;
+  }
+  
+  .login-shola .text-wrapper-2 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.00px;
+    font-family: "Avenir-Roman", Helvetica;
+    font-weight: 400;
+    color: #666666;
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login-shola .frame-3 {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .login-shola .text-field {
+    display: flex;
+    flex-direction: column;
+    width: 568px;
+    align-items: flex-start;
+    gap: 4px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .login-shola .label {
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    height: 27px;
+    border: none;
+    background: none;
+    font-family: "Poppins-Regular", Helvetica;
+    font-weight: 400;
+    color: #666666;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+    padding: 0;
+    padding-left: 0;
+  }
+  
+  .login-shola .text-field-2 {
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    height: 56px;
+    border-radius: 12px;
+    border: 1px solid;
+    border-color: #66666659;
+  }
+  
+  .login-shola .frame-4 {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .login-shola .frame-5 {
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    height: 27px;
+  }
+  
+  .login-shola .label-2 {
+    position: absolute;
+    top: -1px;
+    left: 0;
+    font-family: "Poppins-Regular", Helvetica;
+    font-weight: 400;
+    color: #666666;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login-shola .password-hide-see {
+    position: absolute;
+    width: 75px;
+    height: 27px;
+    top: 0;
+    left: 486px;
+  }
+  
+  .login-shola .icon {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 3px;
+    left: 0;
+  }
+  
+  .login-shola .text-wrapper-3 {
+    position: absolute;
+    top: 0;
+    left: 32px;
+    font-family: "Poppins-Regular", Helvetica;
+    font-weight: 400;
+    color: #666666cc;
+    font-size: 18px;
+    text-align: right;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login-shola .text-wrapper-4 {
+    position: relative;
+    width: fit-content;
+    font-family: "Poppins-Regular", Helvetica;
+    font-weight: 400;
+    color: #111111;
+    font-size: 16px;
+    text-align: right;
+    letter-spacing: 0;
+    line-height: normal;
+    text-decoration: underline;
+  }
+  
+  .login-shola .check-box {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 8px 8px 0px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .login-shola .img {
+    position: relative;
+    width: 24px;
+    height: 24px;
+  }
+  
+  .login-shola .i-want-to-receive {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.00px;
+    font-family: "Poppins-Regular", Helvetica;
+    font-weight: 400;
+    color: #333333;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login-shola .button {
+    all: unset;
+    box-sizing: border-box;
+    position: relative;
+    width: 568px;
+    height: 64px;
+    background-color: #111111;
+    border-radius: 32px;
+    overflow: hidden;
+    border: 1px solid;
+    opacity: 0.25;
+  }
+  
+  .login-shola .sign-up-wrapper {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    position: relative;
+    top: 15px;
+    left: 252px;
+  }
+  
+  .login-shola .sign-up {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.00px;
+    font-family: "Poppins-Medium", Helvetica;
+    font-weight: 500;
+    color: #ffffff;
+    font-size: 22px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login-shola .divider-3 {
+    width: 580px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .login-shola .frame-6 {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    position: relative;
+    flex: 0 0 auto;
+  }
+  
+  .login-shola .text-wrapper-5 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.00px;
+    font-family: "Poppins-Medium", Helvetica;
+    font-weight: 500;
+    color: #333333;
+    font-size: 24px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login-shola .frame-wrapper {
+    all: unset;
+    box-sizing: border-box;
+    position: relative;
+    width: 580px;
+    height: 64px;
+    border-radius: 32px;
+    overflow: hidden;
+    border: 1px solid;
+    border-color: #111111;
+  }
+  
+  .login-shola .div-wrapper {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    position: relative;
+    top: 15px;
+    left: 248px;
+  }
+  
+  .login-shola .text-wrapper-6 {
+    position: relative;
+    width: fit-content;
+    margin-top: -1.00px;
+    font-family: "Poppins-Medium", Helvetica;
+    font-weight: 500;
+    color: #111111;
+    font-size: 22px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .login-shola .image-2 {
+    position: absolute;
+    width: 728px;
+    height: 728px;
+    top: 204px;
+    left: 0;
+    object-fit: cover;
+  }

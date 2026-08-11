@@ -1,0 +1,73 @@
+.profile-container {
+    margin: 0;
+    padding: 20px;
+    max-width: 800px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: 32%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-header h2 {
+    font-size: 26px;
+    font-weight: bold;
+    color: #333;
+}
+
+.profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-weight: bold;
+}
+
+.detail-item label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+}
+
+.detail-item input {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f3f3f3;
+    color: #333;
+}
+
+.detail-item input[readonly] {
+    background-color: #e9e9e9;
+    color: #666;
+    cursor: not-allowed;
+}
+
+.profile-card {
+    background: none;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+    /* border: 1px solid #000 !important;
+    border-radius: 10px !important; Rounded corners */
+}
+
+.nav-item .nav-link {
+    background-color: #f9f9f9;
+    color: #666;
+}
